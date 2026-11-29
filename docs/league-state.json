@@ -1,11 +1,11 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-11-29T00:01:41.575557+00:00",
+  "generated_at_utc": "2026-11-29T07:22:05.110041+00:00",
   "source": "Sleeper API",
   "league_id": "1332851598593908736",
   "user_id": "731759054447321088",
   "freshness": {
-    "generated_at_utc": "2026-11-29T00:01:41.575557+00:00",
+    "generated_at_utc": "2026-11-29T07:22:05.110041+00:00",
     "refresh_target_minutes": 15
   },
   "nfl_state": {
@@ -85,9 +85,10 @@
     "avatar": null,
     "company_id": null,
     "league_id": "1332851598593908736",
-    "sport": "nfl",
-    "season_type": "regular",
+    "shard": 697,
     "season": "2026",
+    "season_type": "regular",
+    "sport": "nfl",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 3.0,
@@ -143,7 +144,6 @@
       "pts_allow_7_13": 6.0,
       "st_ff": 1.0
     },
-    "shard": 697,
     "last_message_id": "1432173217027461120",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
@@ -3582,10 +3582,10 @@
           "status": "Active"
         },
         {
-          "player_id": "8121",
-          "name": "Romeo Doubs",
+          "player_id": "6819",
+          "name": "Michael Pittman",
           "position": "WR",
-          "team": "NE",
+          "team": "PIT",
           "status": "Active"
         },
         {
@@ -3649,10 +3649,10 @@
           "status": "Active"
         },
         {
-          "player_id": "6819",
-          "name": "Michael Pittman",
+          "player_id": "8121",
+          "name": "Romeo Doubs",
           "position": "WR",
-          "team": "PIT",
+          "team": "NE",
           "status": "Active"
         }
       ],
