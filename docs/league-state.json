@@ -1,11 +1,11 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-12-01T05:26:00.715409+00:00",
+  "generated_at_utc": "2026-12-02T00:08:40.960093+00:00",
   "source": "Sleeper API",
   "league_id": "1332851598593908736",
   "user_id": "731759054447321088",
   "freshness": {
-    "generated_at_utc": "2026-12-01T05:26:00.715409+00:00",
+    "generated_at_utc": "2026-12-02T00:08:40.960093+00:00",
     "refresh_target_minutes": 15
   },
   "nfl_state": {
@@ -17,7 +17,7 @@
     "previous_season": "2025",
     "season_start_date": "2026-09-09",
     "display_week": 12,
-    "league_create_season": "2026",
+    "league_create_season": "2027",
     "season_has_scores": true
   },
   "league": {
@@ -30,7 +30,7 @@
     },
     "settings": {
       "best_ball": 0,
-      "last_report": 11,
+      "last_report": 12,
       "waiver_budget": 100,
       "disable_adds": 0,
       "divisions": 0,
@@ -48,7 +48,7 @@
       "playoff_type": 0,
       "taxi_slots": 3,
       "sub_start_time_eligibility": 1,
-      "last_scored_leg": 11,
+      "last_scored_leg": 12,
       "daily_waivers_days": 9898,
       "sub_lock_if_starter_active": 0,
       "playoff_week_start": 15,
@@ -85,6 +85,10 @@
     "avatar": null,
     "company_id": null,
     "league_id": "1332851598593908736",
+    "shard": 697,
+    "season": "2026",
+    "season_type": "regular",
+    "sport": "nfl",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 3.0,
@@ -140,21 +144,17 @@
       "pts_allow_7_13": 6.0,
       "st_ff": 1.0
     },
-    "season": "2026",
-    "season_type": "regular",
-    "sport": "nfl",
-    "shard": 697,
-    "last_message_id": "1432173217027461120",
-    "last_author_avatar": null,
-    "last_author_display_name": "sys",
-    "last_author_id": "166666666666666666",
-    "last_author_is_bot": true,
+    "last_message_id": "1433541037971738624",
+    "last_author_avatar": "15d7cf259bc30eab8f6120f45f652fb6",
+    "last_author_display_name": "BuiltFoardTough",
+    "last_author_id": "727024339593056256",
+    "last_author_is_bot": false,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1795819212733,
-    "draft_id": "1332851598610690048",
+    "last_message_time": 1796145326659,
     "last_pinned_message_id": null,
     "last_read_id": null,
+    "draft_id": "1332851598610690048",
     "previous_league_id": "1204162266396639232",
     "roster_positions": [
       "QB",
@@ -553,18 +553,18 @@
     ],
     "settings": {
       "division": 2,
-      "fpts": 2151,
-      "fpts_against": 1760,
-      "fpts_against_decimal": 82,
-      "fpts_decimal": 76,
+      "fpts": 2330,
+      "fpts_against": 1902,
+      "fpts_against_decimal": 54,
+      "fpts_decimal": 40,
       "losses": 3,
-      "ppts": 2297,
-      "ppts_decimal": 42,
+      "ppts": 2495,
+      "ppts_decimal": 36,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 56,
       "waiver_position": 2,
-      "wins": 19
+      "wins": 21
     }
   },
   "all_rosters": [
@@ -780,10 +780,10 @@
           "status": "Active"
         },
         {
-          "player_id": "9224",
-          "name": "Chase Brown",
+          "player_id": "11584",
+          "name": "Bucky Irving",
           "position": "RB",
-          "team": "CIN",
+          "team": "TB",
           "status": "Active"
         },
         {
@@ -794,10 +794,10 @@
           "status": "Active"
         },
         {
-          "player_id": "9487",
-          "name": "Parker Washington",
+          "player_id": "11632",
+          "name": "Malik Nabers",
           "position": "WR",
-          "team": "JAX",
+          "team": "NYG",
           "status": "Active"
         },
         {
@@ -808,17 +808,17 @@
           "status": "Active"
         },
         {
-          "player_id": "11632",
-          "name": "Malik Nabers",
+          "player_id": "2449",
+          "name": "Stefon Diggs",
           "position": "WR",
-          "team": "NYG",
+          "team": "WAS",
           "status": "Active"
         },
         {
-          "player_id": "11584",
-          "name": "Bucky Irving",
-          "position": "RB",
-          "team": "TB",
+          "player_id": "4983",
+          "name": "DJ Moore",
+          "position": "WR",
+          "team": "BUF",
           "status": "Active"
         },
         {
@@ -859,24 +859,10 @@
           "status": "Active"
         },
         {
-          "player_id": "2449",
-          "name": "Stefon Diggs",
-          "position": "WR",
-          "team": "WAS",
-          "status": "Active"
-        },
-        {
           "player_id": "4017",
           "name": "Deshaun Watson",
           "position": "QB",
           "team": "CLE",
-          "status": "Active"
-        },
-        {
-          "player_id": "4983",
-          "name": "DJ Moore",
-          "position": "WR",
-          "team": "BUF",
           "status": "Active"
         },
         {
@@ -898,6 +884,20 @@
           "name": "Breece Hall",
           "position": "RB",
           "team": "NYJ",
+          "status": "Active"
+        },
+        {
+          "player_id": "9224",
+          "name": "Chase Brown",
+          "position": "RB",
+          "team": "CIN",
+          "status": "Active"
+        },
+        {
+          "player_id": "9487",
+          "name": "Parker Washington",
+          "position": "WR",
+          "team": "JAX",
           "status": "Active"
         },
         {
@@ -949,18 +949,18 @@
       ],
       "settings": {
         "division": 1,
-        "fpts": 1951,
-        "fpts_against": 1964,
-        "fpts_against_decimal": 74,
-        "fpts_decimal": 44,
-        "losses": 6,
-        "ppts": 2273,
-        "ppts_decimal": 30,
+        "fpts": 2147,
+        "fpts_against": 2165,
+        "fpts_against_decimal": 90,
+        "fpts_decimal": 90,
+        "losses": 7,
+        "ppts": 2512,
+        "ppts_decimal": 8,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 20,
         "waiver_position": 4,
-        "wins": 16
+        "wins": 17
       }
     },
     {
@@ -1330,18 +1330,18 @@
       ],
       "settings": {
         "division": 2,
-        "fpts": 2151,
-        "fpts_against": 1760,
-        "fpts_against_decimal": 82,
-        "fpts_decimal": 76,
+        "fpts": 2330,
+        "fpts_against": 1902,
+        "fpts_against_decimal": 54,
+        "fpts_decimal": 40,
         "losses": 3,
-        "ppts": 2297,
-        "ppts_decimal": 42,
+        "ppts": 2495,
+        "ppts_decimal": 36,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 56,
         "waiver_position": 2,
-        "wins": 19
+        "wins": 21
       }
     },
     {
@@ -1725,13 +1725,13 @@
       ],
       "settings": {
         "division": 1,
-        "fpts": 2034,
-        "fpts_against": 1714,
-        "fpts_against_decimal": 0,
-        "fpts_decimal": 72,
-        "losses": 4,
-        "ppts": 2294,
-        "ppts_decimal": 80,
+        "fpts": 2179,
+        "fpts_against": 1888,
+        "fpts_against_decimal": 54,
+        "fpts_decimal": 38,
+        "losses": 6,
+        "ppts": 2461,
+        "ppts_decimal": 56,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 78,
@@ -2092,13 +2092,13 @@
       ],
       "settings": {
         "division": 2,
-        "fpts": 1739,
-        "fpts_against": 1879,
-        "fpts_against_decimal": 6,
-        "fpts_decimal": 6,
-        "losses": 13,
-        "ppts": 1950,
-        "ppts_decimal": 86,
+        "fpts": 1852,
+        "fpts_against": 2022,
+        "fpts_against_decimal": 98,
+        "fpts_decimal": 84,
+        "losses": 15,
+        "ppts": 2118,
+        "ppts_decimal": 24,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
@@ -2297,17 +2297,17 @@
           "status": "Active"
         },
         {
-          "player_id": "6797",
-          "name": "Justin Herbert",
+          "player_id": "4972",
+          "name": "Mason Rudolph",
           "position": "QB",
-          "team": "LAC",
+          "team": "PIT",
           "status": "Active"
         },
         {
-          "player_id": "13337",
-          "name": "Emmett Johnson",
+          "player_id": "8408",
+          "name": "Jordan Mason",
           "position": "RB",
-          "team": "KC",
+          "team": "MIN",
           "status": "Active"
         },
         {
@@ -2318,10 +2318,10 @@
           "status": "Active"
         },
         {
-          "player_id": "8146",
-          "name": "Garrett Wilson",
+          "player_id": "12514",
+          "name": "Emeka Egbuka",
           "position": "WR",
-          "team": "NYJ",
+          "team": "TB",
           "status": "Active"
         },
         {
@@ -2390,13 +2390,6 @@
           "status": "Active"
         },
         {
-          "player_id": "12514",
-          "name": "Emeka Egbuka",
-          "position": "WR",
-          "team": "TB",
-          "status": "Active"
-        },
-        {
           "player_id": "13302",
           "name": "Adam Randall",
           "position": "RB",
@@ -2404,10 +2397,10 @@
           "status": "Active"
         },
         {
-          "player_id": "4972",
-          "name": "Mason Rudolph",
-          "position": "QB",
-          "team": "PIT",
+          "player_id": "13337",
+          "name": "Emmett Johnson",
+          "position": "RB",
+          "team": "KC",
           "status": "Active"
         },
         {
@@ -2432,10 +2425,17 @@
           "status": "Active"
         },
         {
-          "player_id": "8408",
-          "name": "Jordan Mason",
-          "position": "RB",
-          "team": "MIN",
+          "player_id": "6797",
+          "name": "Justin Herbert",
+          "position": "QB",
+          "team": "LAC",
+          "status": "Active"
+        },
+        {
+          "player_id": "8146",
+          "name": "Garrett Wilson",
+          "position": "WR",
+          "team": "NYJ",
           "status": "Active"
         }
       ],
@@ -2473,18 +2473,18 @@
       ],
       "settings": {
         "division": 1,
-        "fpts": 1591,
-        "fpts_against": 1685,
-        "fpts_against_decimal": 42,
-        "fpts_decimal": 10,
+        "fpts": 1792,
+        "fpts_against": 1797,
+        "fpts_against_decimal": 40,
+        "fpts_decimal": 12,
         "losses": 13,
-        "ppts": 1847,
-        "ppts_decimal": 98,
+        "ppts": 2071,
+        "ppts_decimal": 48,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 66,
         "waiver_position": 6,
-        "wins": 9
+        "wins": 11
       }
     },
     {
@@ -2868,13 +2868,13 @@
       ],
       "settings": {
         "division": 2,
-        "fpts": 1302,
-        "fpts_against": 1638,
-        "fpts_against_decimal": 98,
-        "fpts_decimal": 60,
-        "losses": 18,
-        "ppts": 1605,
-        "ppts_decimal": 64,
+        "fpts": 1444,
+        "fpts_against": 1817,
+        "fpts_against_decimal": 62,
+        "fpts_decimal": 32,
+        "losses": 20,
+        "ppts": 1782,
+        "ppts_decimal": 16,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 14,
@@ -3263,13 +3263,13 @@
       ],
       "settings": {
         "division": 1,
-        "fpts": 1424,
-        "fpts_against": 1859,
-        "fpts_against_decimal": 8,
-        "fpts_decimal": 86,
-        "losses": 21,
-        "ppts": 1693,
-        "ppts_decimal": 66,
+        "fpts": 1536,
+        "fpts_against": 2060,
+        "fpts_against_decimal": 10,
+        "fpts_decimal": 84,
+        "losses": 23,
+        "ppts": 1849,
+        "ppts_decimal": 32,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 100,
@@ -3468,13 +3468,6 @@
       ],
       "starters": [
         {
-          "player_id": "12545",
-          "name": "Tyler Shough",
-          "position": "QB",
-          "team": "NO",
-          "status": "Active"
-        },
-        {
           "player_id": "421",
           "name": "Matthew Stafford",
           "position": "QB",
@@ -3538,10 +3531,10 @@
           "status": "Active"
         },
         {
-          "player_id": "NYG",
-          "name": "New York Giants",
+          "player_id": "SF",
+          "name": "San Francisco 49ers",
           "position": "DEF",
-          "team": "NYG",
+          "team": "SF",
           "status": null
         }
       ],
@@ -3589,6 +3582,13 @@
           "status": "Active"
         },
         {
+          "player_id": "8121",
+          "name": "Romeo Doubs",
+          "position": "WR",
+          "team": "NE",
+          "status": "Active"
+        },
+        {
           "player_id": "9501",
           "name": "DeMario Douglas",
           "position": "WR",
@@ -3610,10 +3610,10 @@
           "status": null
         },
         {
-          "player_id": "SF",
-          "name": "San Francisco 49ers",
+          "player_id": "NYG",
+          "name": "New York Giants",
           "position": "DEF",
-          "team": "SF",
+          "team": "NYG",
           "status": null
         }
       ],
@@ -3642,34 +3642,34 @@
       ],
       "reserve": [
         {
+          "player_id": "12545",
+          "name": "Tyler Shough",
+          "position": "QB",
+          "team": "NO",
+          "status": "Active"
+        },
+        {
           "player_id": "4881",
           "name": "Lamar Jackson",
           "position": "QB",
           "team": "BAL",
           "status": "Active"
-        },
-        {
-          "player_id": "8121",
-          "name": "Romeo Doubs",
-          "position": "WR",
-          "team": "NE",
-          "status": "Active"
         }
       ],
       "settings": {
         "division": 2,
-        "fpts": 1572,
-        "fpts_against": 1756,
-        "fpts_against_decimal": 26,
-        "fpts_decimal": 66,
-        "losses": 15,
-        "ppts": 1849,
-        "ppts_decimal": 2,
+        "fpts": 1716,
+        "fpts_against": 1870,
+        "fpts_against_decimal": 4,
+        "fpts_decimal": 58,
+        "losses": 16,
+        "ppts": 2031,
+        "ppts_decimal": 84,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 74,
         "waiver_position": 10,
-        "wins": 7
+        "wins": 8
       }
     },
     {
@@ -4053,18 +4053,18 @@
       ],
       "settings": {
         "division": 1,
-        "fpts": 1683,
-        "fpts_against": 1909,
-        "fpts_against_decimal": 90,
-        "fpts_decimal": 42,
+        "fpts": 1857,
+        "fpts_against": 2054,
+        "fpts_against_decimal": 56,
+        "fpts_decimal": 96,
         "losses": 14,
-        "ppts": 1948,
-        "ppts_decimal": 58,
+        "ppts": 2150,
+        "ppts_decimal": 62,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 21,
         "waiver_position": 7,
-        "wins": 8
+        "wins": 10
       }
     },
     {
@@ -4448,18 +4448,18 @@
       ],
       "settings": {
         "division": 2,
-        "fpts": 2269,
-        "fpts_against": 1552,
-        "fpts_against_decimal": 96,
-        "fpts_decimal": 60,
+        "fpts": 2470,
+        "fpts_against": 1749,
+        "fpts_against_decimal": 42,
+        "fpts_decimal": 76,
         "losses": 3,
-        "ppts": 2359,
-        "ppts_decimal": 90,
+        "ppts": 2591,
+        "ppts_decimal": 66,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 16,
         "waiver_position": 5,
-        "wins": 19
+        "wins": 21
       }
     }
   ],
