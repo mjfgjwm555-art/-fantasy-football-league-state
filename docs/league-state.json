@@ -1,11 +1,11 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-12-03T21:10:25.672825+00:00",
+  "generated_at_utc": "2026-12-04T10:39:01.903078+00:00",
   "source": "Sleeper API",
   "league_id": "1332851598593908736",
   "user_id": "731759054447321088",
   "freshness": {
-    "generated_at_utc": "2026-12-03T21:10:25.672825+00:00",
+    "generated_at_utc": "2026-12-04T10:39:01.903078+00:00",
     "refresh_target_minutes": 15
   },
   "nfl_state": {
@@ -85,10 +85,6 @@
     "avatar": null,
     "company_id": null,
     "league_id": "1332851598593908736",
-    "shard": 697,
-    "season": "2026",
-    "season_type": "regular",
-    "sport": "nfl",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 3.0,
@@ -144,18 +140,27 @@
       "pts_allow_7_13": 6.0,
       "st_ff": 1.0
     },
-    "last_message_id": "1433874754271469568",
-    "draft_id": "1332851598610690048",
+    "season": "2026",
+    "sport": "nfl",
+    "season_type": "regular",
+    "shard": 697,
+    "last_message_id": "1434370652327936000",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1796224890824,
+    "last_message_time": 1796343122135,
     "last_pinned_message_id": null,
+    "draft_id": "1332851598610690048",
     "last_read_id": null,
     "previous_league_id": "1204162266396639232",
+    "bracket_id": null,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": null,
+    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "QB",
@@ -179,11 +184,6 @@
       "BN",
       "BN"
     ],
-    "group_id": null,
-    "bracket_id": null,
-    "bracket_overrides_id": null,
-    "loser_bracket_id": null,
-    "loser_bracket_overrides_id": null,
     "total_rosters": 10
   },
   "my_roster": {
@@ -1795,6 +1795,13 @@
           "status": "Active"
         },
         {
+          "player_id": "12540",
+          "name": "Chimere Dike",
+          "position": "WR",
+          "team": "TEN",
+          "status": "Active"
+        },
+        {
           "player_id": "13289",
           "name": "Drew Allar",
           "position": "QB",
@@ -1816,17 +1823,17 @@
           "status": "Inactive"
         },
         {
+          "player_id": "13968",
+          "name": "Drew Stevens",
+          "position": "K",
+          "team": "WAS",
+          "status": "Active"
+        },
+        {
           "player_id": "3214",
           "name": "Hunter Henry",
           "position": "TE",
           "team": "NE",
-          "status": "Active"
-        },
-        {
-          "player_id": "4227",
-          "name": "Harrison Butker",
-          "position": "K",
-          "team": "KC",
           "status": "Active"
         },
         {
@@ -1855,13 +1862,6 @@
           "name": "Trevor Lawrence",
           "position": "QB",
           "team": "JAX",
-          "status": "Active"
-        },
-        {
-          "player_id": "8111",
-          "name": "Cade Otton",
-          "position": "TE",
-          "team": "TB",
           "status": "Active"
         },
         {
@@ -1886,6 +1886,13 @@
           "status": "Active"
         },
         {
+          "player_id": "8210",
+          "name": "Chig Okonkwo",
+          "position": "TE",
+          "team": "WAS",
+          "status": "Active"
+        },
+        {
           "player_id": "9228",
           "name": "Bryce Young",
           "position": "QB",
@@ -1900,10 +1907,10 @@
           "status": "Active"
         },
         {
-          "player_id": "CLE",
-          "name": "Cleveland Browns",
+          "player_id": "BUF",
+          "name": "Buffalo Bills",
           "position": "DEF",
-          "team": "CLE",
+          "team": "BUF",
           "status": null
         },
         {
@@ -1923,10 +1930,10 @@
           "status": "Active"
         },
         {
-          "player_id": "9228",
-          "name": "Bryce Young",
+          "player_id": "11559",
+          "name": "Michael Penix",
           "position": "QB",
-          "team": "CAR",
+          "team": "ATL",
           "status": "Active"
         },
         {
@@ -1937,10 +1944,10 @@
           "status": "Active"
         },
         {
-          "player_id": "12527",
-          "name": "Ashton Jeanty",
+          "player_id": "8151",
+          "name": "Kenneth Walker",
           "position": "RB",
-          "team": "LV",
+          "team": "KC",
           "status": "Active"
         },
         {
@@ -1951,24 +1958,24 @@
           "status": "Active"
         },
         {
+          "player_id": "12540",
+          "name": "Chimere Dike",
+          "position": "WR",
+          "team": "TEN",
+          "status": "Active"
+        },
+        {
+          "player_id": "8210",
+          "name": "Chig Okonkwo",
+          "position": "TE",
+          "team": "WAS",
+          "status": "Active"
+        },
+        {
           "player_id": "13346",
           "name": "Denzel Boston",
           "position": "WR",
           "team": "CLE",
-          "status": "Active"
-        },
-        {
-          "player_id": "12517",
-          "name": "Colston Loveland",
-          "position": "TE",
-          "team": "CHI",
-          "status": "Active"
-        },
-        {
-          "player_id": "9480",
-          "name": "Brenton Strange",
-          "position": "TE",
-          "team": "JAX",
           "status": "Active"
         },
         {
@@ -1979,28 +1986,21 @@
           "status": "Active"
         },
         {
-          "player_id": "12185",
-          "name": "Spencer Shrader",
+          "player_id": "13968",
+          "name": "Drew Stevens",
           "position": "K",
-          "team": "IND",
+          "team": "WAS",
           "status": "Active"
         },
         {
-          "player_id": "JAX",
-          "name": "Jacksonville Jaguars",
+          "player_id": "BUF",
+          "name": "Buffalo Bills",
           "position": "DEF",
-          "team": "JAX",
+          "team": "BUF",
           "status": null
         }
       ],
       "bench": [
-        {
-          "player_id": "11559",
-          "name": "Michael Penix",
-          "position": "QB",
-          "team": "ATL",
-          "status": "Active"
-        },
         {
           "player_id": "11624",
           "name": "Xavier Worthy",
@@ -2009,17 +2009,31 @@
           "status": "Active"
         },
         {
+          "player_id": "12185",
+          "name": "Spencer Shrader",
+          "position": "K",
+          "team": "IND",
+          "status": "Active"
+        },
+        {
+          "player_id": "12517",
+          "name": "Colston Loveland",
+          "position": "TE",
+          "team": "CHI",
+          "status": "Active"
+        },
+        {
+          "player_id": "12527",
+          "name": "Ashton Jeanty",
+          "position": "RB",
+          "team": "LV",
+          "status": "Active"
+        },
+        {
           "player_id": "3214",
           "name": "Hunter Henry",
           "position": "TE",
           "team": "NE",
-          "status": "Active"
-        },
-        {
-          "player_id": "4227",
-          "name": "Harrison Butker",
-          "position": "K",
-          "team": "KC",
           "status": "Active"
         },
         {
@@ -2037,24 +2051,24 @@
           "status": "Active"
         },
         {
-          "player_id": "8111",
-          "name": "Cade Otton",
+          "player_id": "9228",
+          "name": "Bryce Young",
+          "position": "QB",
+          "team": "CAR",
+          "status": "Active"
+        },
+        {
+          "player_id": "9480",
+          "name": "Brenton Strange",
           "position": "TE",
-          "team": "TB",
+          "team": "JAX",
           "status": "Active"
         },
         {
-          "player_id": "8151",
-          "name": "Kenneth Walker",
-          "position": "RB",
-          "team": "KC",
-          "status": "Active"
-        },
-        {
-          "player_id": "CLE",
-          "name": "Cleveland Browns",
+          "player_id": "JAX",
+          "name": "Jacksonville Jaguars",
           "position": "DEF",
-          "team": "CLE",
+          "team": "JAX",
           "status": null
         }
       ],
@@ -3087,13 +3101,6 @@
           "status": "Active"
         },
         {
-          "player_id": "11576",
-          "name": "Braelon Allen",
-          "position": "RB",
-          "team": "NYJ",
-          "status": "Active"
-        },
-        {
           "player_id": "4035",
           "name": "Alvin Kamara",
           "position": "RB",
@@ -3101,10 +3108,17 @@
           "status": "Active"
         },
         {
-          "player_id": "11625",
-          "name": "Adonai Mitchell",
+          "player_id": "12469",
+          "name": "Dylan Sampson",
+          "position": "RB",
+          "team": "CLE",
+          "status": "Active"
+        },
+        {
+          "player_id": "6803",
+          "name": "Brandon Aiyuk",
           "position": "WR",
-          "team": "NYJ",
+          "team": "SF",
           "status": "Active"
         },
         {
@@ -3152,6 +3166,13 @@
       ],
       "bench": [
         {
+          "player_id": "11576",
+          "name": "Braelon Allen",
+          "position": "RB",
+          "team": "NYJ",
+          "status": "Active"
+        },
+        {
           "player_id": "11581",
           "name": "MarShawn Lloyd",
           "position": "RB",
@@ -3159,17 +3180,17 @@
           "status": "Active"
         },
         {
+          "player_id": "11625",
+          "name": "Adonai Mitchell",
+          "position": "WR",
+          "team": "NYJ",
+          "status": "Active"
+        },
+        {
           "player_id": "11628",
           "name": "Marvin Harrison",
           "position": "WR",
           "team": "ARI",
-          "status": "Active"
-        },
-        {
-          "player_id": "12469",
-          "name": "Dylan Sampson",
-          "position": "RB",
-          "team": "CLE",
           "status": "Active"
         },
         {
@@ -3205,13 +3226,6 @@
           "name": "Jacoby Brissett",
           "position": "QB",
           "team": "ARI",
-          "status": "Active"
-        },
-        {
-          "player_id": "6803",
-          "name": "Brandon Aiyuk",
-          "position": "WR",
-          "team": "SF",
           "status": "Active"
         },
         {
@@ -4102,6 +4116,13 @@
           "status": "Active"
         },
         {
+          "player_id": "11648",
+          "name": "Kedon Slovis",
+          "position": "QB",
+          "team": "ARI",
+          "status": "Active"
+        },
+        {
           "player_id": "12519",
           "name": "Luther Burden",
           "position": "WR",
@@ -4141,13 +4162,6 @@
           "name": "Davante Adams",
           "position": "WR",
           "team": "LAR",
-          "status": "Active"
-        },
-        {
-          "player_id": "260",
-          "name": "Josh Johnson",
-          "position": "QB",
-          "team": "CIN",
           "status": "Active"
         },
         {
@@ -4351,6 +4365,13 @@
           "status": "Active"
         },
         {
+          "player_id": "11648",
+          "name": "Kedon Slovis",
+          "position": "QB",
+          "team": "ARI",
+          "status": "Active"
+        },
+        {
           "player_id": "13272",
           "name": "Carson Beck",
           "position": "QB",
@@ -4362,13 +4383,6 @@
           "name": "Davante Adams",
           "position": "WR",
           "team": "LAR",
-          "status": "Active"
-        },
-        {
-          "player_id": "260",
-          "name": "Josh Johnson",
-          "position": "QB",
-          "team": "CIN",
           "status": "Active"
         },
         {
