@@ -1,11 +1,11 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-12-04T10:39:01.903078+00:00",
+  "generated_at_utc": "2026-12-04T19:26:53.311793+00:00",
   "source": "Sleeper API",
   "league_id": "1332851598593908736",
   "user_id": "731759054447321088",
   "freshness": {
-    "generated_at_utc": "2026-12-04T10:39:01.903078+00:00",
+    "generated_at_utc": "2026-12-04T19:26:53.311793+00:00",
     "refresh_target_minutes": 15
   },
   "nfl_state": {
@@ -85,6 +85,10 @@
     "avatar": null,
     "company_id": null,
     "league_id": "1332851598593908736",
+    "shard": 697,
+    "season": "2026",
+    "season_type": "regular",
+    "sport": "nfl",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 3.0,
@@ -140,10 +144,6 @@
       "pts_allow_7_13": 6.0,
       "st_ff": 1.0
     },
-    "season": "2026",
-    "sport": "nfl",
-    "season_type": "regular",
-    "shard": 697,
     "last_message_id": "1434370652327936000",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
@@ -1958,10 +1958,10 @@
           "status": "Active"
         },
         {
-          "player_id": "12540",
-          "name": "Chimere Dike",
+          "player_id": "5872",
+          "name": "Deebo Samuel",
           "position": "WR",
-          "team": "TEN",
+          "team": "SF",
           "status": "Active"
         },
         {
@@ -2030,17 +2030,17 @@
           "status": "Active"
         },
         {
+          "player_id": "12540",
+          "name": "Chimere Dike",
+          "position": "WR",
+          "team": "TEN",
+          "status": "Active"
+        },
+        {
           "player_id": "3214",
           "name": "Hunter Henry",
           "position": "TE",
           "team": "NE",
-          "status": "Active"
-        },
-        {
-          "player_id": "5872",
-          "name": "Deebo Samuel",
-          "position": "WR",
-          "team": "SF",
           "status": "Active"
         },
         {
@@ -3891,10 +3891,10 @@
           "status": "Active"
         },
         {
-          "player_id": "6813",
-          "name": "Jonathan Taylor",
+          "player_id": "9753",
+          "name": "Zach Charbonnet",
           "position": "RB",
-          "team": "IND",
+          "team": "SEA",
           "status": "Active"
         },
         {
@@ -3956,13 +3956,6 @@
       ],
       "bench": [
         {
-          "player_id": "11638",
-          "name": "Ricky Pearsall",
-          "position": "WR",
-          "team": "SF",
-          "status": "Inactive"
-        },
-        {
           "player_id": "11729",
           "name": "Sione Vaki",
           "position": "RB",
@@ -3981,6 +3974,13 @@
           "name": "Makai Lemon",
           "position": "WR",
           "team": "PHI",
+          "status": "Active"
+        },
+        {
+          "player_id": "4943",
+          "name": "Sam Darnold",
+          "position": "QB",
+          "team": "SEA",
           "status": "Active"
         },
         {
@@ -4005,6 +4005,13 @@
           "status": "Active"
         },
         {
+          "player_id": "6813",
+          "name": "Jonathan Taylor",
+          "position": "RB",
+          "team": "IND",
+          "status": "Active"
+        },
+        {
           "player_id": "8132",
           "name": "Tyler Allgeier",
           "position": "RB",
@@ -4016,13 +4023,6 @@
           "name": "Khalil Shakir",
           "position": "WR",
           "team": "BUF",
-          "status": "Active"
-        },
-        {
-          "player_id": "9753",
-          "name": "Zach Charbonnet",
-          "position": "RB",
-          "team": "SEA",
           "status": "Active"
         }
       ],
@@ -4051,11 +4051,11 @@
       ],
       "reserve": [
         {
-          "player_id": "4943",
-          "name": "Sam Darnold",
-          "position": "QB",
-          "team": "SEA",
-          "status": "Active"
+          "player_id": "11638",
+          "name": "Ricky Pearsall",
+          "position": "WR",
+          "team": "SF",
+          "status": "Inactive"
         },
         {
           "player_id": "9226",
