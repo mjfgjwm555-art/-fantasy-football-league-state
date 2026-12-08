@@ -1,16 +1,16 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-12-07T16:18:35.924033+00:00",
+  "generated_at_utc": "2026-12-08T05:17:35.712308+00:00",
   "source": "Sleeper API",
   "league_id": "1332851598593908736",
   "user_id": "731759054447321088",
   "freshness": {
-    "generated_at_utc": "2026-12-07T16:18:35.924033+00:00",
+    "generated_at_utc": "2026-12-08T05:17:35.712308+00:00",
     "refresh_target_minutes": 15
   },
   "nfl_state": {
-    "week": 13,
-    "leg": 13,
+    "week": 14,
+    "leg": 14,
     "season": "2026",
     "season_type": "regular",
     "league_season": "2026",
