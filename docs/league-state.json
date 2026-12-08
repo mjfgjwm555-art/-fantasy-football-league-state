@@ -1,11 +1,11 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-12-08T05:17:35.712308+00:00",
+  "generated_at_utc": "2026-12-08T16:59:04.827871+00:00",
   "source": "Sleeper API",
   "league_id": "1332851598593908736",
   "user_id": "731759054447321088",
   "freshness": {
-    "generated_at_utc": "2026-12-08T05:17:35.712308+00:00",
+    "generated_at_utc": "2026-12-08T16:59:04.827871+00:00",
     "refresh_target_minutes": 15
   },
   "nfl_state": {
@@ -48,7 +48,7 @@
       "playoff_type": 0,
       "taxi_slots": 3,
       "sub_start_time_eligibility": 1,
-      "last_scored_leg": 12,
+      "last_scored_leg": 13,
       "daily_waivers_days": 9898,
       "sub_lock_if_starter_active": 0,
       "playoff_week_start": 15,
@@ -85,6 +85,10 @@
     "avatar": null,
     "company_id": null,
     "league_id": "1332851598593908736",
+    "shard": 697,
+    "season": "2026",
+    "season_type": "regular",
+    "sport": "nfl",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 3.0,
@@ -140,25 +144,23 @@
       "pts_allow_7_13": 6.0,
       "st_ff": 1.0
     },
-    "season": "2026",
-    "season_type": "regular",
-    "shard": 697,
-    "sport": "nfl",
-    "last_message_id": "1435429810309468160",
-    "last_author_avatar": "613b34adae9fb7799cea62ed1645ba96",
-    "last_author_display_name": "Doctorie",
-    "last_author_id": "731759054447321088",
-    "last_author_is_bot": false,
+    "last_message_id": "1436018252026245120",
+    "last_author_avatar": null,
+    "last_author_display_name": "sys",
+    "last_author_id": "166666666666666666",
+    "last_author_is_bot": true,
     "last_message_attachment": null,
-    "last_message_text_map": null,
-    "last_message_time": 1796595645076,
-    "last_pinned_message_id": null,
     "draft_id": "1332851598610690048",
+    "last_message_text_map": null,
+    "last_message_time": 1796735940514,
+    "last_pinned_message_id": null,
     "last_read_id": null,
     "previous_league_id": "1204162266396639232",
     "bracket_id": null,
     "bracket_overrides_id": null,
     "group_id": null,
+    "loser_bracket_id": null,
+    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "QB",
@@ -182,8 +184,6 @@
       "BN",
       "BN"
     ],
-    "loser_bracket_id": null,
-    "loser_bracket_overrides_id": null,
     "total_rosters": 10
   },
   "my_roster": {
@@ -239,13 +239,6 @@
         "name": "Jonah Coleman",
         "position": "RB",
         "team": "DEN",
-        "status": "Active"
-      },
-      {
-        "player_id": "13347",
-        "name": "Demond Claiborne",
-        "position": "RB",
-        "team": "MIN",
         "status": "Active"
       },
       {
@@ -391,10 +384,10 @@
         "status": "Active"
       },
       {
-        "player_id": "8150",
-        "name": "Kyren Williams",
+        "player_id": "4034",
+        "name": "Christian McCaffrey",
         "position": "RB",
-        "team": "LAR",
+        "team": "SF",
         "status": "Active"
       },
       {
@@ -405,10 +398,10 @@
         "status": "Active"
       },
       {
-        "player_id": "7526",
-        "name": "Jaylen Waddle",
+        "player_id": "9997",
+        "name": "Zay Flowers",
         "position": "WR",
-        "team": "DEN",
+        "team": "BAL",
         "status": "Active"
       },
       {
@@ -426,10 +419,10 @@
         "status": "Active"
       },
       {
-        "player_id": "4034",
-        "name": "Christian McCaffrey",
-        "position": "RB",
-        "team": "SF",
+        "player_id": "11635",
+        "name": "Ladd McConkey",
+        "position": "WR",
+        "team": "LAC",
         "status": "Active"
       },
       {
@@ -448,13 +441,6 @@
       }
     ],
     "bench": [
-      {
-        "player_id": "11635",
-        "name": "Ladd McConkey",
-        "position": "WR",
-        "team": "LAC",
-        "status": "Active"
-      },
       {
         "player_id": "12490",
         "name": "Bhayshul Tuten",
@@ -477,17 +463,17 @@
         "status": "Active"
       },
       {
-        "player_id": "5859",
-        "name": "A.J. Brown",
-        "position": "WR",
-        "team": "NE",
-        "status": "Active"
-      },
-      {
         "player_id": "7021",
         "name": "Rico Dowdle",
         "position": "RB",
         "team": "PIT",
+        "status": "Active"
+      },
+      {
+        "player_id": "7526",
+        "name": "Jaylen Waddle",
+        "position": "WR",
+        "team": "DEN",
         "status": "Active"
       },
       {
@@ -505,17 +491,17 @@
         "status": "Active"
       },
       {
+        "player_id": "8150",
+        "name": "Kyren Williams",
+        "position": "RB",
+        "team": "LAR",
+        "status": "Active"
+      },
+      {
         "player_id": "9486",
         "name": "Dontayvion Wicks",
         "position": "WR",
         "team": "PHI",
-        "status": "Active"
-      },
-      {
-        "player_id": "9997",
-        "name": "Zay Flowers",
-        "position": "WR",
-        "team": "BAL",
         "status": "Active"
       }
     ],
@@ -544,27 +530,27 @@
         "status": "Active"
       },
       {
-        "player_id": "13347",
-        "name": "Demond Claiborne",
-        "position": "RB",
-        "team": "MIN",
+        "player_id": "5859",
+        "name": "A.J. Brown",
+        "position": "WR",
+        "team": "NE",
         "status": "Active"
       }
     ],
     "settings": {
       "division": 2,
-      "fpts": 2330,
-      "fpts_against": 1902,
-      "fpts_against_decimal": 54,
-      "fpts_decimal": 40,
+      "fpts": 2487,
+      "fpts_against": 2021,
+      "fpts_against_decimal": 18,
+      "fpts_decimal": 80,
       "losses": 3,
-      "ppts": 2495,
+      "ppts": 2685,
       "ppts_decimal": 36,
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 56,
       "waiver_position": 2,
-      "wins": 21
+      "wins": 23
     }
   },
   "all_rosters": [
@@ -815,10 +801,10 @@
           "status": "Active"
         },
         {
-          "player_id": "11632",
-          "name": "Malik Nabers",
+          "player_id": "9487",
+          "name": "Parker Washington",
           "position": "WR",
-          "team": "NYG",
+          "team": "JAX",
           "status": "Active"
         },
         {
@@ -829,14 +815,21 @@
           "status": "Active"
         },
         {
-          "player_id": "CIN",
-          "name": "Cincinnati Bengals",
+          "player_id": "CHI",
+          "name": "Chicago Bears",
           "position": "DEF",
-          "team": "CIN",
+          "team": "CHI",
           "status": null
         }
       ],
       "bench": [
+        {
+          "player_id": "11632",
+          "name": "Malik Nabers",
+          "position": "WR",
+          "team": "NYG",
+          "status": "Active"
+        },
         {
           "player_id": "12512",
           "name": "Quinshon Judkins",
@@ -887,13 +880,6 @@
           "status": "Active"
         },
         {
-          "player_id": "9487",
-          "name": "Parker Washington",
-          "position": "WR",
-          "team": "JAX",
-          "status": "Active"
-        },
-        {
           "player_id": "9502",
           "name": "Tank Dell",
           "position": "WR",
@@ -901,10 +887,10 @@
           "status": "Active"
         },
         {
-          "player_id": "CHI",
-          "name": "Chicago Bears",
+          "player_id": "CIN",
+          "name": "Cincinnati Bengals",
           "position": "DEF",
-          "team": "CHI",
+          "team": "CIN",
           "status": null
         }
       ],
@@ -949,13 +935,13 @@
       ],
       "settings": {
         "division": 1,
-        "fpts": 2147,
-        "fpts_against": 2165,
-        "fpts_against_decimal": 90,
-        "fpts_decimal": 90,
-        "losses": 7,
-        "ppts": 2512,
-        "ppts_decimal": 8,
+        "fpts": 2260,
+        "fpts_against": 2295,
+        "fpts_against_decimal": 32,
+        "fpts_decimal": 72,
+        "losses": 9,
+        "ppts": 2650,
+        "ppts_decimal": 30,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 20,
@@ -1016,13 +1002,6 @@
           "name": "Jonah Coleman",
           "position": "RB",
           "team": "DEN",
-          "status": "Active"
-        },
-        {
-          "player_id": "13347",
-          "name": "Demond Claiborne",
-          "position": "RB",
-          "team": "MIN",
           "status": "Active"
         },
         {
@@ -1168,10 +1147,10 @@
           "status": "Active"
         },
         {
-          "player_id": "8150",
-          "name": "Kyren Williams",
+          "player_id": "4034",
+          "name": "Christian McCaffrey",
           "position": "RB",
-          "team": "LAR",
+          "team": "SF",
           "status": "Active"
         },
         {
@@ -1182,10 +1161,10 @@
           "status": "Active"
         },
         {
-          "player_id": "7526",
-          "name": "Jaylen Waddle",
+          "player_id": "9997",
+          "name": "Zay Flowers",
           "position": "WR",
-          "team": "DEN",
+          "team": "BAL",
           "status": "Active"
         },
         {
@@ -1203,10 +1182,10 @@
           "status": "Active"
         },
         {
-          "player_id": "4034",
-          "name": "Christian McCaffrey",
-          "position": "RB",
-          "team": "SF",
+          "player_id": "11635",
+          "name": "Ladd McConkey",
+          "position": "WR",
+          "team": "LAC",
           "status": "Active"
         },
         {
@@ -1225,13 +1204,6 @@
         }
       ],
       "bench": [
-        {
-          "player_id": "11635",
-          "name": "Ladd McConkey",
-          "position": "WR",
-          "team": "LAC",
-          "status": "Active"
-        },
         {
           "player_id": "12490",
           "name": "Bhayshul Tuten",
@@ -1254,17 +1226,17 @@
           "status": "Active"
         },
         {
-          "player_id": "5859",
-          "name": "A.J. Brown",
-          "position": "WR",
-          "team": "NE",
-          "status": "Active"
-        },
-        {
           "player_id": "7021",
           "name": "Rico Dowdle",
           "position": "RB",
           "team": "PIT",
+          "status": "Active"
+        },
+        {
+          "player_id": "7526",
+          "name": "Jaylen Waddle",
+          "position": "WR",
+          "team": "DEN",
           "status": "Active"
         },
         {
@@ -1282,17 +1254,17 @@
           "status": "Active"
         },
         {
+          "player_id": "8150",
+          "name": "Kyren Williams",
+          "position": "RB",
+          "team": "LAR",
+          "status": "Active"
+        },
+        {
           "player_id": "9486",
           "name": "Dontayvion Wicks",
           "position": "WR",
           "team": "PHI",
-          "status": "Active"
-        },
-        {
-          "player_id": "9997",
-          "name": "Zay Flowers",
-          "position": "WR",
-          "team": "BAL",
           "status": "Active"
         }
       ],
@@ -1321,27 +1293,27 @@
           "status": "Active"
         },
         {
-          "player_id": "13347",
-          "name": "Demond Claiborne",
-          "position": "RB",
-          "team": "MIN",
+          "player_id": "5859",
+          "name": "A.J. Brown",
+          "position": "WR",
+          "team": "NE",
           "status": "Active"
         }
       ],
       "settings": {
         "division": 2,
-        "fpts": 2330,
-        "fpts_against": 1902,
-        "fpts_against_decimal": 54,
-        "fpts_decimal": 40,
+        "fpts": 2487,
+        "fpts_against": 2021,
+        "fpts_against_decimal": 18,
+        "fpts_decimal": 80,
         "losses": 3,
-        "ppts": 2495,
+        "ppts": 2685,
         "ppts_decimal": 36,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 56,
         "waiver_position": 2,
-        "wins": 21
+        "wins": 23
       }
     },
     {
@@ -1725,18 +1697,18 @@
       ],
       "settings": {
         "division": 1,
-        "fpts": 2179,
-        "fpts_against": 1888,
-        "fpts_against_decimal": 54,
-        "fpts_decimal": 38,
+        "fpts": 2343,
+        "fpts_against": 2014,
+        "fpts_against_decimal": 76,
+        "fpts_decimal": 28,
         "losses": 6,
-        "ppts": 2461,
-        "ppts_decimal": 56,
+        "ppts": 2661,
+        "ppts_decimal": 96,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 78,
         "waiver_position": 9,
-        "wins": 18
+        "wins": 20
       }
     },
     {
@@ -2106,13 +2078,13 @@
       ],
       "settings": {
         "division": 2,
-        "fpts": 1852,
-        "fpts_against": 2022,
-        "fpts_against_decimal": 98,
-        "fpts_decimal": 84,
-        "losses": 15,
-        "ppts": 2118,
-        "ppts_decimal": 24,
+        "fpts": 1965,
+        "fpts_against": 2196,
+        "fpts_against_decimal": 72,
+        "fpts_decimal": 0,
+        "losses": 17,
+        "ppts": 2268,
+        "ppts_decimal": 30,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 0,
@@ -2218,13 +2190,6 @@
           "status": "Active"
         },
         {
-          "player_id": "13394",
-          "name": "Josh Cameron",
-          "position": "WR",
-          "team": "JAX",
-          "status": "Active"
-        },
-        {
           "player_id": "4972",
           "name": "Mason Rudolph",
           "position": "QB",
@@ -2311,10 +2276,10 @@
           "status": "Active"
         },
         {
-          "player_id": "4972",
-          "name": "Mason Rudolph",
+          "player_id": "6797",
+          "name": "Justin Herbert",
           "position": "QB",
-          "team": "PIT",
+          "team": "LAC",
           "status": "Active"
         },
         {
@@ -2325,10 +2290,10 @@
           "status": "Active"
         },
         {
-          "player_id": "7588",
-          "name": "Javonte Williams",
+          "player_id": "12489",
+          "name": "RJ Harvey",
           "position": "RB",
-          "team": "DAL",
+          "team": "DEN",
           "status": "Active"
         },
         {
@@ -2353,10 +2318,10 @@
           "status": "Active"
         },
         {
-          "player_id": "8137",
-          "name": "George Pickens",
+          "player_id": "8146",
+          "name": "Garrett Wilson",
           "position": "WR",
-          "team": "DAL",
+          "team": "NYJ",
           "status": "Active"
         },
         {
@@ -2418,10 +2383,10 @@
           "status": "Active"
         },
         {
-          "player_id": "13394",
-          "name": "Josh Cameron",
-          "position": "WR",
-          "team": "JAX",
+          "player_id": "4972",
+          "name": "Mason Rudolph",
+          "position": "QB",
+          "team": "PIT",
           "status": "Active"
         },
         {
@@ -2439,17 +2404,17 @@
           "status": "Active"
         },
         {
-          "player_id": "6797",
-          "name": "Justin Herbert",
-          "position": "QB",
-          "team": "LAC",
+          "player_id": "7588",
+          "name": "Javonte Williams",
+          "position": "RB",
+          "team": "DAL",
           "status": "Active"
         },
         {
-          "player_id": "8146",
-          "name": "Garrett Wilson",
+          "player_id": "8137",
+          "name": "George Pickens",
           "position": "WR",
-          "team": "NYJ",
+          "team": "DAL",
           "status": "Active"
         }
       ],
@@ -2471,13 +2436,6 @@
       ],
       "reserve": [
         {
-          "player_id": "12489",
-          "name": "RJ Harvey",
-          "position": "RB",
-          "team": "DEN",
-          "status": "Active"
-        },
-        {
           "player_id": "13302",
           "name": "Adam Randall",
           "position": "RB",
@@ -2487,13 +2445,13 @@
       ],
       "settings": {
         "division": 1,
-        "fpts": 1792,
-        "fpts_against": 1797,
-        "fpts_against_decimal": 40,
-        "fpts_decimal": 12,
-        "losses": 13,
-        "ppts": 2071,
-        "ppts_decimal": 48,
+        "fpts": 1910,
+        "fpts_against": 1954,
+        "fpts_against_decimal": 80,
+        "fpts_decimal": 76,
+        "losses": 15,
+        "ppts": 2215,
+        "ppts_decimal": 62,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 66,
@@ -2882,18 +2840,18 @@
       ],
       "settings": {
         "division": 2,
-        "fpts": 1444,
-        "fpts_against": 1817,
-        "fpts_against_decimal": 62,
-        "fpts_decimal": 32,
+        "fpts": 1573,
+        "fpts_against": 1930,
+        "fpts_against_decimal": 44,
+        "fpts_decimal": 74,
         "losses": 20,
-        "ppts": 1782,
-        "ppts_decimal": 16,
+        "ppts": 1958,
+        "ppts_decimal": 94,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 14,
         "waiver_position": 3,
-        "wins": 4
+        "wins": 6
       }
     },
     {
@@ -3277,13 +3235,13 @@
       ],
       "settings": {
         "division": 1,
-        "fpts": 1536,
-        "fpts_against": 2060,
-        "fpts_against_decimal": 10,
-        "fpts_decimal": 84,
-        "losses": 23,
-        "ppts": 1849,
-        "ppts_decimal": 32,
+        "fpts": 1663,
+        "fpts_against": 2223,
+        "fpts_against_decimal": 99,
+        "fpts_decimal": 6,
+        "losses": 25,
+        "ppts": 1993,
+        "ppts_decimal": 24,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 100,
@@ -3672,12 +3630,12 @@
       ],
       "settings": {
         "division": 2,
-        "fpts": 1716,
-        "fpts_against": 1870,
-        "fpts_against_decimal": 4,
-        "fpts_decimal": 58,
-        "losses": 16,
-        "ppts": 2031,
+        "fpts": 1836,
+        "fpts_against": 2042,
+        "fpts_against_decimal": 16,
+        "fpts_decimal": 48,
+        "losses": 18,
+        "ppts": 2178,
         "ppts_decimal": 84,
         "ties": 0,
         "total_moves": 0,
@@ -3877,10 +3835,10 @@
       ],
       "starters": [
         {
-          "player_id": "4943",
-          "name": "Sam Darnold",
+          "player_id": "1166",
+          "name": "Kirk Cousins",
           "position": "QB",
-          "team": "SEA",
+          "team": "LV",
           "status": "Active"
         },
         {
@@ -3956,13 +3914,6 @@
       ],
       "bench": [
         {
-          "player_id": "1166",
-          "name": "Kirk Cousins",
-          "position": "QB",
-          "team": "LV",
-          "status": "Active"
-        },
-        {
           "player_id": "11729",
           "name": "Sione Vaki",
           "position": "RB",
@@ -3981,6 +3932,13 @@
           "name": "Makai Lemon",
           "position": "WR",
           "team": "PHI",
+          "status": "Active"
+        },
+        {
+          "player_id": "4943",
+          "name": "Sam Darnold",
+          "position": "QB",
+          "team": "SEA",
           "status": "Active"
         },
         {
@@ -4067,18 +4025,18 @@
       ],
       "settings": {
         "division": 1,
-        "fpts": 1857,
-        "fpts_against": 2054,
-        "fpts_against_decimal": 56,
-        "fpts_decimal": 96,
+        "fpts": 2031,
+        "fpts_against": 2166,
+        "fpts_against_decimal": 72,
+        "fpts_decimal": 70,
         "losses": 14,
-        "ppts": 2150,
-        "ppts_decimal": 62,
+        "ppts": 2390,
+        "ppts_decimal": 66,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 21,
         "waiver_position": 7,
-        "wins": 10
+        "wins": 12
       }
     },
     {
@@ -4462,18 +4420,18 @@
       ],
       "settings": {
         "division": 2,
-        "fpts": 2470,
-        "fpts_against": 1749,
-        "fpts_against_decimal": 42,
-        "fpts_decimal": 76,
+        "fpts": 2642,
+        "fpts_against": 1869,
+        "fpts_against_decimal": 32,
+        "fpts_decimal": 88,
         "losses": 3,
-        "ppts": 2591,
-        "ppts_decimal": 66,
+        "ppts": 2786,
+        "ppts_decimal": 72,
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 16,
         "waiver_position": 5,
-        "wins": 21
+        "wins": 23
       }
     }
   ],
