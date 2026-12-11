@@ -1,11 +1,11 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-12-10T21:24:49.359504+00:00",
+  "generated_at_utc": "2026-12-11T10:59:55.556103+00:00",
   "source": "Sleeper API",
   "league_id": "1332851598593908736",
   "user_id": "731759054447321088",
   "freshness": {
-    "generated_at_utc": "2026-12-10T21:24:49.359504+00:00",
+    "generated_at_utc": "2026-12-11T10:59:55.556103+00:00",
     "refresh_target_minutes": 15
   },
   "nfl_state": {
@@ -1930,10 +1930,10 @@
           "status": "Active"
         },
         {
-          "player_id": "11559",
-          "name": "Michael Penix",
+          "player_id": "9228",
+          "name": "Bryce Young",
           "position": "QB",
-          "team": "ATL",
+          "team": "CAR",
           "status": "Active"
         },
         {
@@ -1958,10 +1958,10 @@
           "status": "Active"
         },
         {
-          "player_id": "6783",
-          "name": "Jerry Jeudy",
+          "player_id": "5872",
+          "name": "Deebo Samuel",
           "position": "WR",
-          "team": "CLE",
+          "team": "SF",
           "status": "Active"
         },
         {
@@ -1972,10 +1972,10 @@
           "status": "Active"
         },
         {
-          "player_id": "13346",
-          "name": "Denzel Boston",
-          "position": "WR",
-          "team": "CLE",
+          "player_id": "12527",
+          "name": "Ashton Jeanty",
+          "position": "RB",
+          "team": "LV",
           "status": "Active"
         },
         {
@@ -1986,33 +1986,33 @@
           "status": "Active"
         },
         {
-          "player_id": "13968",
-          "name": "Drew Stevens",
+          "player_id": "12185",
+          "name": "Spencer Shrader",
           "position": "K",
-          "team": "WAS",
+          "team": "IND",
           "status": "Active"
         },
         {
-          "player_id": "BUF",
-          "name": "Buffalo Bills",
+          "player_id": "JAX",
+          "name": "Jacksonville Jaguars",
           "position": "DEF",
-          "team": "BUF",
+          "team": "JAX",
           "status": null
         }
       ],
       "bench": [
         {
+          "player_id": "11559",
+          "name": "Michael Penix",
+          "position": "QB",
+          "team": "ATL",
+          "status": "Active"
+        },
+        {
           "player_id": "11624",
           "name": "Xavier Worthy",
           "position": "WR",
           "team": "KC",
-          "status": "Active"
-        },
-        {
-          "player_id": "12185",
-          "name": "Spencer Shrader",
-          "position": "K",
-          "team": "IND",
           "status": "Active"
         },
         {
@@ -2023,17 +2023,24 @@
           "status": "Active"
         },
         {
-          "player_id": "12527",
-          "name": "Ashton Jeanty",
-          "position": "RB",
-          "team": "LV",
-          "status": "Active"
-        },
-        {
           "player_id": "12540",
           "name": "Chimere Dike",
           "position": "WR",
           "team": "TEN",
+          "status": "Active"
+        },
+        {
+          "player_id": "13346",
+          "name": "Denzel Boston",
+          "position": "WR",
+          "team": "CLE",
+          "status": "Active"
+        },
+        {
+          "player_id": "13968",
+          "name": "Drew Stevens",
+          "position": "K",
+          "team": "WAS",
           "status": "Active"
         },
         {
@@ -2044,17 +2051,10 @@
           "status": "Active"
         },
         {
-          "player_id": "5872",
-          "name": "Deebo Samuel",
+          "player_id": "6783",
+          "name": "Jerry Jeudy",
           "position": "WR",
-          "team": "SF",
-          "status": "Active"
-        },
-        {
-          "player_id": "9228",
-          "name": "Bryce Young",
-          "position": "QB",
-          "team": "CAR",
+          "team": "CLE",
           "status": "Active"
         },
         {
@@ -2065,10 +2065,10 @@
           "status": "Active"
         },
         {
-          "player_id": "JAX",
-          "name": "Jacksonville Jaguars",
+          "player_id": "BUF",
+          "name": "Buffalo Bills",
           "position": "DEF",
-          "team": "JAX",
+          "team": "BUF",
           "status": null
         }
       ],
@@ -4285,10 +4285,10 @@
           "status": "Active"
         },
         {
-          "player_id": "4217",
-          "name": "George Kittle",
+          "player_id": "11604",
+          "name": "Brock Bowers",
           "position": "TE",
-          "team": "SF",
+          "team": "LV",
           "status": "Active"
         },
         {
@@ -4299,10 +4299,10 @@
           "status": "Active"
         },
         {
-          "player_id": "8228",
-          "name": "Jaylen Warren",
-          "position": "RB",
-          "team": "PIT",
+          "player_id": "4217",
+          "name": "George Kittle",
+          "position": "TE",
+          "team": "SF",
           "status": "Active"
         },
         {
@@ -4326,13 +4326,6 @@
           "name": "Drake Maye",
           "position": "QB",
           "team": "NE",
-          "status": "Active"
-        },
-        {
-          "player_id": "11604",
-          "name": "Brock Bowers",
-          "position": "TE",
-          "team": "LV",
           "status": "Active"
         },
         {
@@ -4368,6 +4361,13 @@
           "name": "Chase McLaughlin",
           "position": "K",
           "team": "TB",
+          "status": "Active"
+        },
+        {
+          "player_id": "8228",
+          "name": "Jaylen Warren",
+          "position": "RB",
+          "team": "PIT",
           "status": "Active"
         },
         {
