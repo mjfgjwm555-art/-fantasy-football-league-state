@@ -1,11 +1,11 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-12-12T19:36:36.220991+00:00",
+  "generated_at_utc": "2026-12-13T08:10:48.023656+00:00",
   "source": "Sleeper API",
   "league_id": "1332851598593908736",
   "user_id": "731759054447321088",
   "freshness": {
-    "generated_at_utc": "2026-12-12T19:36:36.220991+00:00",
+    "generated_at_utc": "2026-12-13T08:10:48.023656+00:00",
     "refresh_target_minutes": 15
   },
   "nfl_state": {
@@ -85,7 +85,6 @@
     "avatar": null,
     "company_id": null,
     "league_id": "1332851598593908736",
-    "last_message_id": "1436729271589564416",
     "shard": 697,
     "season": "2026",
     "season_type": "regular",
@@ -145,13 +144,14 @@
       "pts_allow_7_13": 6.0,
       "st_ff": 1.0
     },
+    "last_message_id": "1437679663861231616",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1796905460787,
+    "last_message_time": 1797132051963,
     "last_pinned_message_id": null,
     "draft_id": "1332851598610690048",
     "last_read_id": null,
@@ -180,8 +180,8 @@
       "BN"
     ],
     "bracket_id": null,
-    "bracket_overrides_id": null,
     "group_id": null,
+    "bracket_overrides_id": null,
     "loser_bracket_id": null,
     "loser_bracket_overrides_id": null,
     "total_rosters": 10
@@ -815,10 +815,10 @@
           "status": "Active"
         },
         {
-          "player_id": "9487",
-          "name": "Parker Washington",
-          "position": "WR",
-          "team": "JAX",
+          "player_id": "8155",
+          "name": "Breece Hall",
+          "position": "RB",
+          "team": "NYJ",
           "status": "Active"
         },
         {
@@ -880,17 +880,17 @@
           "status": "Active"
         },
         {
-          "player_id": "8155",
-          "name": "Breece Hall",
-          "position": "RB",
-          "team": "NYJ",
-          "status": "Active"
-        },
-        {
           "player_id": "9224",
           "name": "Chase Brown",
           "position": "RB",
           "team": "CIN",
+          "status": "Active"
+        },
+        {
+          "player_id": "9487",
+          "name": "Parker Washington",
+          "position": "WR",
+          "team": "JAX",
           "status": "Active"
         },
         {
@@ -1456,6 +1456,13 @@
           "status": "Active"
         },
         {
+          "player_id": "6083",
+          "name": "Matt Gay",
+          "position": "K",
+          "team": "LV",
+          "status": "Active"
+        },
+        {
           "player_id": "6770",
           "name": "Joe Burrow",
           "position": "QB",
@@ -1517,13 +1524,6 @@
           "position": "WR",
           "team": "LAC",
           "status": "Active"
-        },
-        {
-          "player_id": "GB",
-          "name": "Green Bay Packers",
-          "position": "DEF",
-          "team": "GB",
-          "status": null
         },
         {
           "player_id": "TB",
@@ -1598,10 +1598,10 @@
           "status": "Active"
         },
         {
-          "player_id": "11533",
-          "name": "Brandon Aubrey",
+          "player_id": "6083",
+          "name": "Matt Gay",
           "position": "K",
-          "team": "DAL",
+          "team": "LV",
           "status": "Active"
         },
         {
@@ -1613,6 +1613,13 @@
         }
       ],
       "bench": [
+        {
+          "player_id": "11533",
+          "name": "Brandon Aubrey",
+          "position": "K",
+          "team": "DAL",
+          "status": "Active"
+        },
         {
           "player_id": "12504",
           "name": "Kaleb Johnson",
@@ -1675,13 +1682,6 @@
           "position": "WR",
           "team": "LAC",
           "status": "Active"
-        },
-        {
-          "player_id": "GB",
-          "name": "Green Bay Packers",
-          "position": "DEF",
-          "team": "GB",
-          "status": null
         }
       ],
       "taxi": [
