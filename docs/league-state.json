@@ -1,11 +1,11 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-12-13T08:10:48.023656+00:00",
+  "generated_at_utc": "2026-12-13T23:46:00.227141+00:00",
   "source": "Sleeper API",
   "league_id": "1332851598593908736",
   "user_id": "731759054447321088",
   "freshness": {
-    "generated_at_utc": "2026-12-13T08:10:48.023656+00:00",
+    "generated_at_utc": "2026-12-13T23:46:00.227141+00:00",
     "refresh_target_minutes": 15
   },
   "nfl_state": {
@@ -156,6 +156,9 @@
     "draft_id": "1332851598610690048",
     "last_read_id": null,
     "previous_league_id": "1204162266396639232",
+    "bracket_id": null,
+    "bracket_overrides_id": null,
+    "group_id": null,
     "roster_positions": [
       "QB",
       "QB",
@@ -179,9 +182,6 @@
       "BN",
       "BN"
     ],
-    "bracket_id": null,
-    "group_id": null,
-    "bracket_overrides_id": null,
     "loser_bracket_id": null,
     "loser_bracket_overrides_id": null,
     "total_rosters": 10
@@ -419,10 +419,10 @@
         "status": "Active"
       },
       {
-        "player_id": "12495",
-        "name": "Ollie Gordon",
+        "player_id": "8150",
+        "name": "Kyren Williams",
         "position": "RB",
-        "team": "MIA",
+        "team": "LAR",
         "status": "Active"
       },
       {
@@ -453,6 +453,13 @@
         "name": "Bhayshul Tuten",
         "position": "RB",
         "team": "JAX",
+        "status": "Active"
+      },
+      {
+        "player_id": "12495",
+        "name": "Ollie Gordon",
+        "position": "RB",
+        "team": "MIA",
         "status": "Active"
       },
       {
@@ -502,13 +509,6 @@
         "name": "Trey McBride",
         "position": "TE",
         "team": "ARI",
-        "status": "Active"
-      },
-      {
-        "player_id": "8150",
-        "name": "Kyren Williams",
-        "position": "RB",
-        "team": "LAR",
         "status": "Active"
       },
       {
@@ -1196,10 +1196,10 @@
           "status": "Active"
         },
         {
-          "player_id": "12495",
-          "name": "Ollie Gordon",
+          "player_id": "8150",
+          "name": "Kyren Williams",
           "position": "RB",
-          "team": "MIA",
+          "team": "LAR",
           "status": "Active"
         },
         {
@@ -1230,6 +1230,13 @@
           "name": "Bhayshul Tuten",
           "position": "RB",
           "team": "JAX",
+          "status": "Active"
+        },
+        {
+          "player_id": "12495",
+          "name": "Ollie Gordon",
+          "position": "RB",
+          "team": "MIA",
           "status": "Active"
         },
         {
@@ -1279,13 +1286,6 @@
           "name": "Trey McBride",
           "position": "TE",
           "team": "ARI",
-          "status": "Active"
-        },
-        {
-          "player_id": "8150",
-          "name": "Kyren Williams",
-          "position": "RB",
-          "team": "LAR",
           "status": "Active"
         },
         {
@@ -2358,6 +2358,13 @@
           "position": "K",
           "team": "JAX",
           "status": "Active"
+        },
+        {
+          "player_id": "CLE",
+          "name": "Cleveland Browns",
+          "position": "DEF",
+          "team": "CLE",
+          "status": null
         }
       ],
       "bench": [
@@ -2430,13 +2437,6 @@
           "position": "WR",
           "team": "DAL",
           "status": "Active"
-        },
-        {
-          "player_id": "CLE",
-          "name": "Cleveland Browns",
-          "position": "DEF",
-          "team": "CLE",
-          "status": null
         }
       ],
       "taxi": [
@@ -3467,8 +3467,8 @@
           "status": "Active"
         },
         {
-          "player_id": "6790",
-          "name": "D'Andre Swift",
+          "player_id": "12534",
+          "name": "Kyle Monangai",
           "position": "RB",
           "team": "CHI",
           "status": "Active"
@@ -3509,10 +3509,10 @@
           "status": "Active"
         },
         {
-          "player_id": "12534",
-          "name": "Kyle Monangai",
-          "position": "RB",
-          "team": "CHI",
+          "player_id": "13394",
+          "name": "Josh Cameron",
+          "position": "WR",
+          "team": "JAX",
           "status": "Active"
         },
         {
@@ -3567,10 +3567,10 @@
           "status": "Active"
         },
         {
-          "player_id": "13394",
-          "name": "Josh Cameron",
-          "position": "WR",
-          "team": "JAX",
+          "player_id": "6790",
+          "name": "D'Andre Swift",
+          "position": "RB",
+          "team": "CHI",
           "status": "Active"
         },
         {
@@ -3897,10 +3897,10 @@
           "status": "Active"
         },
         {
-          "player_id": "5947",
-          "name": "Jakobi Meyers",
+          "player_id": "6801",
+          "name": "Tee Higgins",
           "position": "WR",
-          "team": "JAX",
+          "team": "CIN",
           "status": "Active"
         },
         {
@@ -3976,10 +3976,10 @@
           "status": "Active"
         },
         {
-          "player_id": "6801",
-          "name": "Tee Higgins",
+          "player_id": "5947",
+          "name": "Jakobi Meyers",
           "position": "WR",
-          "team": "CIN",
+          "team": "JAX",
           "status": "Active"
         },
         {
@@ -4257,10 +4257,10 @@
           "status": "Active"
         },
         {
-          "player_id": "9221",
-          "name": "Jahmyr Gibbs",
+          "player_id": "5850",
+          "name": "Josh Jacobs",
           "position": "RB",
-          "team": "DET",
+          "team": "GB",
           "status": "Active"
         },
         {
@@ -4292,10 +4292,10 @@
           "status": "Active"
         },
         {
-          "player_id": "5850",
-          "name": "Josh Jacobs",
+          "player_id": "8228",
+          "name": "Jaylen Warren",
           "position": "RB",
-          "team": "GB",
+          "team": "PIT",
           "status": "Active"
         },
         {
@@ -4364,10 +4364,10 @@
           "status": "Active"
         },
         {
-          "player_id": "8228",
-          "name": "Jaylen Warren",
+          "player_id": "9221",
+          "name": "Jahmyr Gibbs",
           "position": "RB",
-          "team": "PIT",
+          "team": "DET",
           "status": "Active"
         },
         {
