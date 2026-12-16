@@ -1,11 +1,11 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-12-15T10:03:13.827103+00:00",
+  "generated_at_utc": "2026-12-16T04:44:21.455036+00:00",
   "source": "Sleeper API",
   "league_id": "1332851598593908736",
   "user_id": "731759054447321088",
   "freshness": {
-    "generated_at_utc": "2026-12-15T10:03:13.827103+00:00",
+    "generated_at_utc": "2026-12-16T04:44:21.455036+00:00",
     "refresh_target_minutes": 15
   },
   "nfl_state": {
@@ -30,7 +30,7 @@
     },
     "settings": {
       "best_ball": 0,
-      "last_report": 13,
+      "last_report": 14,
       "waiver_budget": 100,
       "disable_adds": 0,
       "divisions": 0,
@@ -83,8 +83,12 @@
       "daily_waivers_last_ran": 9
     },
     "avatar": null,
-    "company_id": null,
     "league_id": "1332851598593908736",
+    "company_id": null,
+    "sport": "nfl",
+    "season_type": "regular",
+    "season": "2026",
+    "shard": 697,
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 3.0,
@@ -140,18 +144,14 @@
       "pts_allow_7_13": 6.0,
       "st_ff": 1.0
     },
-    "season": "2026",
-    "season_type": "regular",
-    "sport": "nfl",
-    "last_message_id": "1437679663861231616",
-    "shard": 697,
+    "last_message_id": "1438614045870542859",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1797132051963,
+    "last_message_time": 1797354825993,
     "last_pinned_message_id": null,
     "last_read_id": null,
     "draft_id": "1332851598610690048",
@@ -759,8 +759,8 @@
       ],
       "starters": [
         {
-          "player_id": "11557",
-          "name": "Joe Milton",
+          "player_id": "3294",
+          "name": "Dak Prescott",
           "position": "QB",
           "team": "DAL",
           "status": "Active"
@@ -780,10 +780,10 @@
           "status": "Active"
         },
         {
-          "player_id": "11584",
-          "name": "Bucky Irving",
+          "player_id": "9224",
+          "name": "Chase Brown",
           "position": "RB",
-          "team": "TB",
+          "team": "CIN",
           "status": "Active"
         },
         {
@@ -838,6 +838,20 @@
       ],
       "bench": [
         {
+          "player_id": "11557",
+          "name": "Joe Milton",
+          "position": "QB",
+          "team": "DAL",
+          "status": "Active"
+        },
+        {
+          "player_id": "11584",
+          "name": "Bucky Irving",
+          "position": "RB",
+          "team": "TB",
+          "status": "Active"
+        },
+        {
           "player_id": "11632",
           "name": "Malik Nabers",
           "position": "WR",
@@ -859,13 +873,6 @@
           "status": "Active"
         },
         {
-          "player_id": "3294",
-          "name": "Dak Prescott",
-          "position": "QB",
-          "team": "DAL",
-          "status": "Active"
-        },
-        {
           "player_id": "5846",
           "name": "DK Metcalf",
           "position": "WR",
@@ -877,13 +884,6 @@
           "name": "Gardner Minshew",
           "position": "QB",
           "team": "ARI",
-          "status": "Active"
-        },
-        {
-          "player_id": "9224",
-          "name": "Chase Brown",
-          "position": "RB",
-          "team": "CIN",
           "status": "Active"
         },
         {
@@ -1584,10 +1584,10 @@
           "status": "Active"
         },
         {
-          "player_id": "2216",
-          "name": "Mike Evans",
+          "player_id": "6786",
+          "name": "CeeDee Lamb",
           "position": "WR",
-          "team": "SF",
+          "team": "DAL",
           "status": "Active"
         },
         {
@@ -1598,10 +1598,10 @@
           "status": "Active"
         },
         {
-          "player_id": "6083",
-          "name": "Matt Gay",
+          "player_id": "11533",
+          "name": "Brandon Aubrey",
           "position": "K",
-          "team": "LV",
+          "team": "DAL",
           "status": "Active"
         },
         {
@@ -1614,17 +1614,17 @@
       ],
       "bench": [
         {
-          "player_id": "11533",
-          "name": "Brandon Aubrey",
-          "position": "K",
-          "team": "DAL",
-          "status": "Active"
-        },
-        {
           "player_id": "12504",
           "name": "Kaleb Johnson",
           "position": "RB",
           "team": "PIT",
+          "status": "Active"
+        },
+        {
+          "player_id": "12529",
+          "name": "TreVeyon Henderson",
+          "position": "RB",
+          "team": "NE",
           "status": "Active"
         },
         {
@@ -1642,17 +1642,17 @@
           "status": "Active"
         },
         {
-          "player_id": "5892",
-          "name": "David Montgomery",
-          "position": "RB",
-          "team": "HOU",
+          "player_id": "2216",
+          "name": "Mike Evans",
+          "position": "WR",
+          "team": "SF",
           "status": "Active"
         },
         {
-          "player_id": "6786",
-          "name": "CeeDee Lamb",
-          "position": "WR",
-          "team": "DAL",
+          "player_id": "6083",
+          "name": "Matt Gay",
+          "position": "K",
+          "team": "LV",
           "status": "Active"
         },
         {
@@ -1716,10 +1716,10 @@
           "status": "Active"
         },
         {
-          "player_id": "12529",
-          "name": "TreVeyon Henderson",
+          "player_id": "5892",
+          "name": "David Montgomery",
           "position": "RB",
-          "team": "NE",
+          "team": "HOU",
           "status": "Active"
         }
       ],
@@ -2304,10 +2304,10 @@
           "status": "Active"
         },
         {
-          "player_id": "8408",
-          "name": "Jordan Mason",
+          "player_id": "7588",
+          "name": "Javonte Williams",
           "position": "RB",
-          "team": "MIN",
+          "team": "DAL",
           "status": "Active"
         },
         {
@@ -2318,10 +2318,10 @@
           "status": "Active"
         },
         {
-          "player_id": "12514",
-          "name": "Emeka Egbuka",
+          "player_id": "8137",
+          "name": "George Pickens",
           "position": "WR",
-          "team": "TB",
+          "team": "DAL",
           "status": "Active"
         },
         {
@@ -2397,6 +2397,13 @@
           "status": "Active"
         },
         {
+          "player_id": "12514",
+          "name": "Emeka Egbuka",
+          "position": "WR",
+          "team": "TB",
+          "status": "Active"
+        },
+        {
           "player_id": "13302",
           "name": "Adam Randall",
           "position": "RB",
@@ -2425,17 +2432,10 @@
           "status": "Active"
         },
         {
-          "player_id": "7588",
-          "name": "Javonte Williams",
+          "player_id": "8408",
+          "name": "Jordan Mason",
           "position": "RB",
-          "team": "DAL",
-          "status": "Active"
-        },
-        {
-          "player_id": "8137",
-          "name": "George Pickens",
-          "position": "WR",
-          "team": "DAL",
+          "team": "MIN",
           "status": "Active"
         }
       ],
