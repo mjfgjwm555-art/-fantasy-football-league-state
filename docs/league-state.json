@@ -1,28 +1,28 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-12-16T04:44:21.455036+00:00",
+  "generated_at_utc": "2026-12-16T15:39:59.361626+00:00",
   "source": "Sleeper API",
   "league_id": "1332851598593908736",
   "user_id": "731759054447321088",
   "freshness": {
-    "generated_at_utc": "2026-12-16T04:44:21.455036+00:00",
+    "generated_at_utc": "2026-12-16T15:39:59.361626+00:00",
     "refresh_target_minutes": 15
   },
   "nfl_state": {
     "week": 15,
-    "leg": 15,
-    "season": "2026",
     "season_type": "regular",
+    "season": "2026",
+    "leg": 15,
     "league_season": "2026",
     "previous_season": "2025",
     "season_start_date": "2026-09-09",
-    "display_week": 14,
+    "display_week": 15,
     "league_create_season": "2027",
     "season_has_scores": true
   },
   "league": {
     "name": "Managed Misfits",
-    "status": "in_season",
+    "status": "post_season",
     "metadata": {
       "auto_continue": "on",
       "keeper_deadline": "0",
@@ -77,18 +77,14 @@
       "trade_review_days": 0,
       "bench_lock": 1,
       "offseason_adds": 1,
-      "leg": 14,
+      "leg": 15,
       "reserve_slots": 2,
       "reserve_allow_cov": 1,
       "daily_waivers_last_ran": 9
     },
     "avatar": null,
-    "league_id": "1332851598593908736",
     "company_id": null,
-    "sport": "nfl",
-    "season_type": "regular",
-    "season": "2026",
-    "shard": 697,
+    "league_id": "1332851598593908736",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 3.0,
@@ -144,23 +140,25 @@
       "pts_allow_7_13": 6.0,
       "st_ff": 1.0
     },
-    "last_message_id": "1438614045870542859",
+    "season": "2026",
+    "season_type": "regular",
+    "shard": 697,
+    "sport": "nfl",
+    "last_message_id": "1438840647980179456",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1797354825993,
+    "last_message_time": 1797408852146,
     "last_pinned_message_id": null,
-    "last_read_id": null,
     "draft_id": "1332851598610690048",
+    "last_read_id": null,
     "previous_league_id": "1204162266396639232",
-    "bracket_id": null,
+    "bracket_id": 1438816455322800128,
     "bracket_overrides_id": null,
     "group_id": null,
-    "loser_bracket_id": null,
-    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "QB",
@@ -184,6 +182,8 @@
       "BN",
       "BN"
     ],
+    "loser_bracket_id": 1438816455326994432,
+    "loser_bracket_overrides_id": null,
     "total_rosters": 10
   },
   "my_roster": {
@@ -563,7 +563,7 @@
       "ties": 0,
       "total_moves": 0,
       "waiver_budget_used": 71,
-      "waiver_position": 9,
+      "waiver_position": 5,
       "wins": 25
     }
   },
@@ -687,13 +687,6 @@
           "status": "Active"
         },
         {
-          "player_id": "6011",
-          "name": "Gardner Minshew",
-          "position": "QB",
-          "team": "ARI",
-          "status": "Active"
-        },
-        {
           "player_id": "6904",
           "name": "Jalen Hurts",
           "position": "QB",
@@ -754,6 +747,13 @@
           "name": "Cincinnati Bengals",
           "position": "DEF",
           "team": "CIN",
+          "status": null
+        },
+        {
+          "player_id": "GB",
+          "name": "Green Bay Packers",
+          "position": "DEF",
+          "team": "GB",
           "status": null
         }
       ],
@@ -829,10 +829,10 @@
           "status": "Active"
         },
         {
-          "player_id": "CHI",
-          "name": "Chicago Bears",
+          "player_id": "GB",
+          "name": "Green Bay Packers",
           "position": "DEF",
-          "team": "CHI",
+          "team": "GB",
           "status": null
         }
       ],
@@ -880,13 +880,6 @@
           "status": "Active"
         },
         {
-          "player_id": "6011",
-          "name": "Gardner Minshew",
-          "position": "QB",
-          "team": "ARI",
-          "status": "Active"
-        },
-        {
           "player_id": "9487",
           "name": "Parker Washington",
           "position": "WR",
@@ -899,6 +892,13 @@
           "position": "WR",
           "team": "HOU",
           "status": "Active"
+        },
+        {
+          "player_id": "CHI",
+          "name": "Chicago Bears",
+          "position": "DEF",
+          "team": "CHI",
+          "status": null
         },
         {
           "player_id": "CIN",
@@ -958,8 +958,8 @@
         "ppts_decimal": 88,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 20,
-        "waiver_position": 3,
+        "waiver_budget_used": 60,
+        "waiver_position": 7,
         "wins": 19
       }
     },
@@ -1340,7 +1340,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 71,
-        "waiver_position": 9,
+        "waiver_position": 5,
         "wins": 25
       }
     },
@@ -1456,13 +1456,6 @@
           "status": "Active"
         },
         {
-          "player_id": "6083",
-          "name": "Matt Gay",
-          "position": "K",
-          "team": "LV",
-          "status": "Active"
-        },
-        {
           "player_id": "6770",
           "name": "Joe Burrow",
           "position": "QB",
@@ -1516,6 +1509,13 @@
           "name": "Christian Watson",
           "position": "WR",
           "team": "GB",
+          "status": "Active"
+        },
+        {
+          "player_id": "8205",
+          "name": "Isiah Pacheco",
+          "position": "RB",
+          "team": "DET",
           "status": "Active"
         },
         {
@@ -1649,13 +1649,6 @@
           "status": "Active"
         },
         {
-          "player_id": "6083",
-          "name": "Matt Gay",
-          "position": "K",
-          "team": "LV",
-          "status": "Active"
-        },
-        {
           "player_id": "6806",
           "name": "J.K. Dobbins",
           "position": "RB",
@@ -1674,6 +1667,13 @@
           "name": "Malik Willis",
           "position": "QB",
           "team": "MIA",
+          "status": "Active"
+        },
+        {
+          "player_id": "8205",
+          "name": "Isiah Pacheco",
+          "position": "RB",
+          "team": "DET",
           "status": "Active"
         },
         {
@@ -1734,8 +1734,8 @@
         "ppts_decimal": 32,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 78,
-        "waiver_position": 8,
+        "waiver_budget_used": 83,
+        "waiver_position": 10,
         "wins": 21
       }
     },
@@ -2169,13 +2169,6 @@
           "status": "Active"
         },
         {
-          "player_id": "12509",
-          "name": "Tre' Harris",
-          "position": "WR",
-          "team": "LAC",
-          "status": "Active"
-        },
-        {
           "player_id": "12514",
           "name": "Emeka Egbuka",
           "position": "WR",
@@ -2278,6 +2271,13 @@
           "name": "Jordan Mason",
           "position": "RB",
           "team": "MIN",
+          "status": "Active"
+        },
+        {
+          "player_id": "9506",
+          "name": "Sean Tucker",
+          "position": "RB",
+          "team": "TB",
           "status": "Active"
         },
         {
@@ -2390,13 +2390,6 @@
           "status": "Active"
         },
         {
-          "player_id": "12509",
-          "name": "Tre' Harris",
-          "position": "WR",
-          "team": "LAC",
-          "status": "Active"
-        },
-        {
           "player_id": "12514",
           "name": "Emeka Egbuka",
           "position": "WR",
@@ -2437,6 +2430,13 @@
           "position": "RB",
           "team": "MIN",
           "status": "Active"
+        },
+        {
+          "player_id": "9506",
+          "name": "Sean Tucker",
+          "position": "RB",
+          "team": "TB",
+          "status": "Active"
         }
       ],
       "taxi": [
@@ -2467,8 +2467,8 @@
         "ppts_decimal": 14,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 66,
-        "waiver_position": 5,
+        "waiver_budget_used": 100,
+        "waiver_position": 9,
         "wins": 12
       }
     },
@@ -3258,7 +3258,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 100,
-        "waiver_position": 7,
+        "waiver_position": 4,
         "wins": 1
       }
     },
@@ -3653,7 +3653,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 100,
-        "waiver_position": 10,
+        "waiver_position": 6,
         "wins": 8
       }
     },
@@ -3689,13 +3689,6 @@
           "name": "Kirk Cousins",
           "position": "QB",
           "team": "LV",
-          "status": "Active"
-        },
-        {
-          "player_id": "11729",
-          "name": "Sione Vaki",
-          "position": "RB",
-          "team": "DET",
           "status": "Active"
         },
         {
@@ -3787,6 +3780,13 @@
           "name": "Jonathan Taylor",
           "position": "RB",
           "team": "IND",
+          "status": "Active"
+        },
+        {
+          "player_id": "8111",
+          "name": "Cade Otton",
+          "position": "TE",
+          "team": "TB",
           "status": "Active"
         },
         {
@@ -3934,13 +3934,6 @@
           "status": "Active"
         },
         {
-          "player_id": "11729",
-          "name": "Sione Vaki",
-          "position": "RB",
-          "team": "DET",
-          "status": "Active"
-        },
-        {
           "player_id": "12492",
           "name": "Pat Bryant",
           "position": "WR",
@@ -3980,6 +3973,13 @@
           "name": "Jakobi Meyers",
           "position": "WR",
           "team": "JAX",
+          "status": "Active"
+        },
+        {
+          "player_id": "8111",
+          "name": "Cade Otton",
+          "position": "TE",
+          "team": "TB",
           "status": "Active"
         },
         {
@@ -4047,8 +4047,8 @@
         "ppts_decimal": 10,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 21,
-        "waiver_position": 6,
+        "waiver_budget_used": 57,
+        "waiver_position": 8,
         "wins": 14
       }
     },
@@ -4443,7 +4443,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 16,
-        "waiver_position": 4,
+        "waiver_position": 3,
         "wins": 23
       }
     }
