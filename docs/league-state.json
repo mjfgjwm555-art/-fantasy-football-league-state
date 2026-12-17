@@ -1,11 +1,11 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-12-17T20:19:09.899362+00:00",
+  "generated_at_utc": "2026-12-17T23:44:59.830336+00:00",
   "source": "Sleeper API",
   "league_id": "1332851598593908736",
   "user_id": "731759054447321088",
   "freshness": {
-    "generated_at_utc": "2026-12-17T20:19:09.899362+00:00",
+    "generated_at_utc": "2026-12-17T23:44:59.830336+00:00",
     "refresh_target_minutes": 15
   },
   "nfl_state": {
@@ -83,13 +83,12 @@
       "daily_waivers_last_ran": 9
     },
     "avatar": null,
-    "company_id": null,
     "league_id": "1332851598593908736",
+    "company_id": null,
     "shard": 697,
     "season": "2026",
     "season_type": "regular",
     "sport": "nfl",
-    "last_message_id": "1438840647980179456",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 3.0,
@@ -145,6 +144,7 @@
       "pts_allow_7_13": 6.0,
       "st_ff": 1.0
     },
+    "last_message_id": "1439403120063963136",
     "draft_id": "1332851598610690048",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
@@ -152,7 +152,7 @@
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1797408852146,
+    "last_message_time": 1797542955941,
     "last_pinned_message_id": null,
     "last_read_id": null,
     "previous_league_id": "1204162266396639232",
@@ -270,17 +270,17 @@
         "status": "Active"
       },
       {
+        "player_id": "4972",
+        "name": "Mason Rudolph",
+        "position": "QB",
+        "team": "PIT",
+        "status": "Active"
+      },
+      {
         "player_id": "4984",
         "name": "Josh Allen",
         "position": "QB",
         "team": "BUF",
-        "status": "Active"
-      },
-      {
-        "player_id": "5001",
-        "name": "Dalton Schultz",
-        "position": "TE",
-        "team": "HOU",
         "status": "Active"
       },
       {
@@ -302,13 +302,6 @@
         "name": "Jaylen Waddle",
         "position": "WR",
         "team": "DEN",
-        "status": "Active"
-      },
-      {
-        "player_id": "7527",
-        "name": "Mac Jones",
-        "position": "QB",
-        "team": "SF",
         "status": "Active"
       },
       {
@@ -361,6 +354,13 @@
         "status": "Active"
       },
       {
+        "player_id": "HOU",
+        "name": "Houston Texans",
+        "position": "DEF",
+        "team": "HOU",
+        "status": null
+      },
+      {
         "player_id": "SEA",
         "name": "Seattle Seahawks",
         "position": "DEF",
@@ -409,13 +409,6 @@
         "name": "Zay Flowers",
         "position": "WR",
         "team": "BAL",
-        "status": "Active"
-      },
-      {
-        "player_id": "5001",
-        "name": "Dalton Schultz",
-        "position": "TE",
-        "team": "HOU",
         "status": "Active"
       },
       {
@@ -477,6 +470,13 @@
         "status": "Active"
       },
       {
+        "player_id": "4972",
+        "name": "Mason Rudolph",
+        "position": "QB",
+        "team": "PIT",
+        "status": "Active"
+      },
+      {
         "player_id": "7021",
         "name": "Rico Dowdle",
         "position": "RB",
@@ -488,13 +488,6 @@
         "name": "Jaylen Waddle",
         "position": "WR",
         "team": "DEN",
-        "status": "Active"
-      },
-      {
-        "player_id": "7527",
-        "name": "Mac Jones",
-        "position": "QB",
-        "team": "SF",
         "status": "Active"
       },
       {
@@ -517,6 +510,13 @@
         "position": "WR",
         "team": "PHI",
         "status": "Active"
+      },
+      {
+        "player_id": "HOU",
+        "name": "Houston Texans",
+        "position": "DEF",
+        "team": "HOU",
+        "status": null
       }
     ],
     "taxi": [
@@ -1047,17 +1047,17 @@
           "status": "Active"
         },
         {
+          "player_id": "4972",
+          "name": "Mason Rudolph",
+          "position": "QB",
+          "team": "PIT",
+          "status": "Active"
+        },
+        {
           "player_id": "4984",
           "name": "Josh Allen",
           "position": "QB",
           "team": "BUF",
-          "status": "Active"
-        },
-        {
-          "player_id": "5001",
-          "name": "Dalton Schultz",
-          "position": "TE",
-          "team": "HOU",
           "status": "Active"
         },
         {
@@ -1079,13 +1079,6 @@
           "name": "Jaylen Waddle",
           "position": "WR",
           "team": "DEN",
-          "status": "Active"
-        },
-        {
-          "player_id": "7527",
-          "name": "Mac Jones",
-          "position": "QB",
-          "team": "SF",
           "status": "Active"
         },
         {
@@ -1138,6 +1131,13 @@
           "status": "Active"
         },
         {
+          "player_id": "HOU",
+          "name": "Houston Texans",
+          "position": "DEF",
+          "team": "HOU",
+          "status": null
+        },
+        {
           "player_id": "SEA",
           "name": "Seattle Seahawks",
           "position": "DEF",
@@ -1186,13 +1186,6 @@
           "name": "Zay Flowers",
           "position": "WR",
           "team": "BAL",
-          "status": "Active"
-        },
-        {
-          "player_id": "5001",
-          "name": "Dalton Schultz",
-          "position": "TE",
-          "team": "HOU",
           "status": "Active"
         },
         {
@@ -1254,6 +1247,13 @@
           "status": "Active"
         },
         {
+          "player_id": "4972",
+          "name": "Mason Rudolph",
+          "position": "QB",
+          "team": "PIT",
+          "status": "Active"
+        },
+        {
           "player_id": "7021",
           "name": "Rico Dowdle",
           "position": "RB",
@@ -1265,13 +1265,6 @@
           "name": "Jaylen Waddle",
           "position": "WR",
           "team": "DEN",
-          "status": "Active"
-        },
-        {
-          "player_id": "7527",
-          "name": "Mac Jones",
-          "position": "QB",
-          "team": "SF",
           "status": "Active"
         },
         {
@@ -1294,6 +1287,13 @@
           "position": "WR",
           "team": "PHI",
           "status": "Active"
+        },
+        {
+          "player_id": "HOU",
+          "name": "Houston Texans",
+          "position": "DEF",
+          "team": "HOU",
+          "status": null
         }
       ],
       "taxi": [
@@ -3869,10 +3869,10 @@
           "status": "Active"
         },
         {
-          "player_id": "5967",
-          "name": "Tony Pollard",
+          "player_id": "9753",
+          "name": "Zach Charbonnet",
           "position": "RB",
-          "team": "TEN",
+          "team": "SEA",
           "status": "Active"
         },
         {
@@ -3883,17 +3883,17 @@
           "status": "Active"
         },
         {
-          "player_id": "8148",
-          "name": "Jameson Williams",
+          "player_id": "11620",
+          "name": "Rome Odunze",
           "position": "WR",
-          "team": "DET",
+          "team": "CHI",
           "status": "Active"
         },
         {
-          "player_id": "9484",
-          "name": "Tucker Kraft",
+          "player_id": "8111",
+          "name": "Cade Otton",
           "position": "TE",
-          "team": "GB",
+          "team": "TB",
           "status": "Active"
         },
         {
@@ -3904,10 +3904,10 @@
           "status": "Active"
         },
         {
-          "player_id": "9753",
-          "name": "Zach Charbonnet",
+          "player_id": "5967",
+          "name": "Tony Pollard",
           "position": "RB",
-          "team": "SEA",
+          "team": "TEN",
           "status": "Active"
         },
         {
@@ -3926,13 +3926,6 @@
         }
       ],
       "bench": [
-        {
-          "player_id": "11620",
-          "name": "Rome Odunze",
-          "position": "WR",
-          "team": "CHI",
-          "status": "Active"
-        },
         {
           "player_id": "12492",
           "name": "Pat Bryant",
@@ -3976,13 +3969,6 @@
           "status": "Active"
         },
         {
-          "player_id": "8111",
-          "name": "Cade Otton",
-          "position": "TE",
-          "team": "TB",
-          "status": "Active"
-        },
-        {
           "player_id": "8132",
           "name": "Tyler Allgeier",
           "position": "RB",
@@ -3994,6 +3980,20 @@
           "name": "Khalil Shakir",
           "position": "WR",
           "team": "BUF",
+          "status": "Active"
+        },
+        {
+          "player_id": "8148",
+          "name": "Jameson Williams",
+          "position": "WR",
+          "team": "DET",
+          "status": "Active"
+        },
+        {
+          "player_id": "9484",
+          "name": "Tucker Kraft",
+          "position": "TE",
+          "team": "GB",
           "status": "Active"
         }
       ],
