@@ -1,18 +1,18 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-12-17T09:24:22.907445+00:00",
+  "generated_at_utc": "2026-12-17T15:56:46.849881+00:00",
   "source": "Sleeper API",
   "league_id": "1332851598593908736",
   "user_id": "731759054447321088",
   "freshness": {
-    "generated_at_utc": "2026-12-17T09:24:22.907445+00:00",
+    "generated_at_utc": "2026-12-17T15:56:46.849881+00:00",
     "refresh_target_minutes": 15
   },
   "nfl_state": {
     "week": 15,
-    "season_type": "regular",
-    "season": "2026",
     "leg": 15,
+    "season": "2026",
+    "season_type": "regular",
     "league_season": "2026",
     "previous_season": "2025",
     "season_start_date": "2026-09-09",
@@ -145,6 +145,7 @@
       "st_ff": 1.0
     },
     "last_message_id": "1438840647980179456",
+    "draft_id": "1332851598610690048",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
@@ -154,9 +155,7 @@
     "last_message_time": 1797408852146,
     "last_pinned_message_id": null,
     "last_read_id": null,
-    "draft_id": "1332851598610690048",
     "previous_league_id": "1204162266396639232",
-    "group_id": null,
     "roster_positions": [
       "QB",
       "QB",
@@ -182,6 +181,7 @@
     ],
     "bracket_id": 1438816455322800128,
     "bracket_overrides_id": null,
+    "group_id": null,
     "loser_bracket_id": 1438816455326994432,
     "loser_bracket_overrides_id": null,
     "total_rosters": 10
@@ -2346,10 +2346,10 @@
           "status": "Active"
         },
         {
-          "player_id": "7525",
-          "name": "DeVonta Smith",
-          "position": "WR",
-          "team": "PHI",
+          "player_id": "9506",
+          "name": "Sean Tucker",
+          "position": "RB",
+          "team": "TB",
           "status": "Active"
         },
         {
@@ -2425,17 +2425,17 @@
           "status": "Active"
         },
         {
+          "player_id": "7525",
+          "name": "DeVonta Smith",
+          "position": "WR",
+          "team": "PHI",
+          "status": "Active"
+        },
+        {
           "player_id": "8408",
           "name": "Jordan Mason",
           "position": "RB",
           "team": "MIN",
-          "status": "Active"
-        },
-        {
-          "player_id": "9506",
-          "name": "Sean Tucker",
-          "position": "RB",
-          "team": "TB",
           "status": "Active"
         }
       ],
