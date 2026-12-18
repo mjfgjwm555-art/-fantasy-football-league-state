@@ -1,11 +1,11 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-12-17T23:44:59.830336+00:00",
+  "generated_at_utc": "2026-12-18T02:46:27.596814+00:00",
   "source": "Sleeper API",
   "league_id": "1332851598593908736",
   "user_id": "731759054447321088",
   "freshness": {
-    "generated_at_utc": "2026-12-17T23:44:59.830336+00:00",
+    "generated_at_utc": "2026-12-18T02:46:27.596814+00:00",
     "refresh_target_minutes": 15
   },
   "nfl_state": {
@@ -83,12 +83,8 @@
       "daily_waivers_last_ran": 9
     },
     "avatar": null,
-    "league_id": "1332851598593908736",
     "company_id": null,
-    "shard": 697,
-    "season": "2026",
-    "season_type": "regular",
-    "sport": "nfl",
+    "league_id": "1332851598593908736",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 3.0,
@@ -144,10 +140,14 @@
       "pts_allow_7_13": 6.0,
       "st_ff": 1.0
     },
+    "season": "2026",
+    "season_type": "regular",
+    "shard": 697,
+    "sport": "nfl",
     "last_message_id": "1439403120063963136",
-    "draft_id": "1332851598610690048",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
+    "draft_id": "1332851598610690048",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
@@ -4250,17 +4250,17 @@
           "status": "Active"
         },
         {
-          "player_id": "11292",
-          "name": "Tommy DeVito",
+          "player_id": "11648",
+          "name": "Kedon Slovis",
           "position": "QB",
-          "team": "NE",
+          "team": "ARI",
           "status": "Active"
         },
         {
-          "player_id": "5850",
-          "name": "Josh Jacobs",
+          "player_id": "9221",
+          "name": "Jahmyr Gibbs",
           "position": "RB",
-          "team": "GB",
+          "team": "DET",
           "status": "Active"
         },
         {
@@ -4285,24 +4285,24 @@
           "status": "Active"
         },
         {
-          "player_id": "11604",
-          "name": "Brock Bowers",
-          "position": "TE",
-          "team": "LV",
-          "status": "Active"
-        },
-        {
-          "player_id": "8228",
-          "name": "Jaylen Warren",
-          "position": "RB",
-          "team": "PIT",
-          "status": "Active"
-        },
-        {
           "player_id": "4217",
           "name": "George Kittle",
           "position": "TE",
           "team": "SF",
+          "status": "Active"
+        },
+        {
+          "player_id": "5850",
+          "name": "Josh Jacobs",
+          "position": "RB",
+          "team": "GB",
+          "status": "Active"
+        },
+        {
+          "player_id": "11604",
+          "name": "Brock Bowers",
+          "position": "TE",
+          "team": "LV",
           "status": "Active"
         },
         {
@@ -4322,17 +4322,17 @@
       ],
       "bench": [
         {
-          "player_id": "11564",
-          "name": "Drake Maye",
+          "player_id": "11292",
+          "name": "Tommy DeVito",
           "position": "QB",
           "team": "NE",
           "status": "Active"
         },
         {
-          "player_id": "11648",
-          "name": "Kedon Slovis",
+          "player_id": "11564",
+          "name": "Drake Maye",
           "position": "QB",
-          "team": "ARI",
+          "team": "NE",
           "status": "Active"
         },
         {
@@ -4364,10 +4364,10 @@
           "status": "Active"
         },
         {
-          "player_id": "9221",
-          "name": "Jahmyr Gibbs",
+          "player_id": "8228",
+          "name": "Jaylen Warren",
           "position": "RB",
-          "team": "DET",
+          "team": "PIT",
           "status": "Active"
         },
         {
