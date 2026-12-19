@@ -1,11 +1,11 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-12-19T18:50:20.736471+00:00",
+  "generated_at_utc": "2026-12-19T21:50:44.537506+00:00",
   "source": "Sleeper API",
   "league_id": "1332851598593908736",
   "user_id": "731759054447321088",
   "freshness": {
-    "generated_at_utc": "2026-12-19T18:50:20.736471+00:00",
+    "generated_at_utc": "2026-12-19T21:50:44.537506+00:00",
     "refresh_target_minutes": 15
   },
   "nfl_state": {
@@ -85,6 +85,10 @@
     "avatar": null,
     "company_id": null,
     "league_id": "1332851598593908736",
+    "shard": 697,
+    "season": "2026",
+    "season_type": "regular",
+    "sport": "nfl",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 3.0,
@@ -140,11 +144,7 @@
       "pts_allow_7_13": 6.0,
       "st_ff": 1.0
     },
-    "season": "2026",
-    "season_type": "regular",
-    "shard": 697,
-    "sport": "nfl",
-    "last_message_id": "1439844724184748032",
+    "last_message_id": "1440121408830062592",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
@@ -152,7 +152,7 @@
     "last_message_attachment": null,
     "draft_id": "1332851598610690048",
     "last_message_text_map": null,
-    "last_message_time": 1797648242568,
+    "last_message_time": 1797714209328,
     "last_pinned_message_id": null,
     "last_read_id": null,
     "previous_league_id": "1204162266396639232",
@@ -2232,13 +2232,6 @@
           "status": "Active"
         },
         {
-          "player_id": "5995",
-          "name": "Justice Hill",
-          "position": "RB",
-          "team": "BAL",
-          "status": "Active"
-        },
-        {
           "player_id": "6797",
           "name": "Justin Herbert",
           "position": "QB",
@@ -2264,6 +2257,13 @@
           "name": "Javonte Williams",
           "position": "RB",
           "team": "DAL",
+          "status": "Active"
+        },
+        {
+          "player_id": "7694",
+          "name": "Tommy Tremble",
+          "position": "TE",
+          "team": "CAR",
           "status": "Active"
         },
         {
@@ -2346,10 +2346,10 @@
           "status": "Active"
         },
         {
-          "player_id": "10859",
-          "name": "Sam LaPorta",
+          "player_id": "7694",
+          "name": "Tommy Tremble",
           "position": "TE",
-          "team": "DET",
+          "team": "CAR",
           "status": "Active"
         },
         {
@@ -2382,6 +2382,13 @@
         }
       ],
       "bench": [
+        {
+          "player_id": "10859",
+          "name": "Sam LaPorta",
+          "position": "TE",
+          "team": "DET",
+          "status": "Active"
+        },
         {
           "player_id": "11583",
           "name": "Jonathon Brooks",
@@ -2429,13 +2436,6 @@
           "name": "Kyler Murray",
           "position": "QB",
           "team": "MIN",
-          "status": "Active"
-        },
-        {
-          "player_id": "5995",
-          "name": "Justice Hill",
-          "position": "RB",
-          "team": "BAL",
           "status": "Active"
         },
         {
@@ -4164,17 +4164,17 @@
           "status": "Active"
         },
         {
+          "player_id": "5119",
+          "name": "Jason Sanders",
+          "position": "K",
+          "team": "NYJ",
+          "status": "Active"
+        },
+        {
           "player_id": "5850",
           "name": "Josh Jacobs",
           "position": "RB",
           "team": "GB",
-          "status": "Active"
-        },
-        {
-          "player_id": "6650",
-          "name": "Chase McLaughlin",
-          "position": "K",
-          "team": "TB",
           "status": "Active"
         },
         {
@@ -4371,10 +4371,10 @@
           "status": "Active"
         },
         {
-          "player_id": "6650",
-          "name": "Chase McLaughlin",
+          "player_id": "5119",
+          "name": "Jason Sanders",
           "position": "K",
-          "team": "TB",
+          "team": "NYJ",
           "status": "Active"
         },
         {
