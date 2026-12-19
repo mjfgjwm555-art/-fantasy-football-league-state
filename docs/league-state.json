@@ -1,18 +1,18 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-12-19T02:41:06.353062+00:00",
+  "generated_at_utc": "2026-12-19T08:37:07.393638+00:00",
   "source": "Sleeper API",
   "league_id": "1332851598593908736",
   "user_id": "731759054447321088",
   "freshness": {
-    "generated_at_utc": "2026-12-19T02:41:06.353062+00:00",
+    "generated_at_utc": "2026-12-19T08:37:07.393638+00:00",
     "refresh_target_minutes": 15
   },
   "nfl_state": {
     "week": 15,
-    "leg": 15,
-    "season": "2026",
     "season_type": "regular",
+    "season": "2026",
+    "leg": 15,
     "league_season": "2026",
     "previous_season": "2025",
     "season_start_date": "2026-09-09",
@@ -85,11 +85,10 @@
     "avatar": null,
     "company_id": null,
     "league_id": "1332851598593908736",
-    "last_message_id": "1439843888331264000",
-    "sport": "nfl",
     "shard": 697,
     "season": "2026",
     "season_type": "regular",
+    "sport": "nfl",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 3.0,
@@ -145,22 +144,18 @@
       "pts_allow_7_13": 6.0,
       "st_ff": 1.0
     },
+    "last_message_id": "1439844724184748032",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1797648043285,
+    "last_message_time": 1797648242568,
     "last_pinned_message_id": null,
     "draft_id": "1332851598610690048",
     "last_read_id": null,
     "previous_league_id": "1204162266396639232",
-    "bracket_id": 1438816455322800128,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": 1438816455326994432,
-    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "QB",
@@ -184,6 +179,11 @@
       "BN",
       "BN"
     ],
+    "bracket_id": 1438816455322800128,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": 1438816455326994432,
+    "loser_bracket_overrides_id": null,
     "total_rosters": 10
   },
   "my_roster": {
@@ -1914,26 +1914,26 @@
           "status": "Active"
         },
         {
-          "player_id": "BUF",
-          "name": "Buffalo Bills",
-          "position": "DEF",
-          "team": "BUF",
-          "status": null
-        },
-        {
           "player_id": "JAX",
           "name": "Jacksonville Jaguars",
           "position": "DEF",
           "team": "JAX",
           "status": null
+        },
+        {
+          "player_id": "WAS",
+          "name": "Washington Commanders",
+          "position": "DEF",
+          "team": "WAS",
+          "status": null
         }
       ],
       "starters": [
         {
-          "player_id": "7523",
-          "name": "Trevor Lawrence",
+          "player_id": "829",
+          "name": "Andy Dalton",
           "position": "QB",
-          "team": "JAX",
+          "team": "PHI",
           "status": "Active"
         },
         {
@@ -2000,10 +2000,10 @@
           "status": "Active"
         },
         {
-          "player_id": "JAX",
-          "name": "Jacksonville Jaguars",
+          "player_id": "WAS",
+          "name": "Washington Commanders",
           "position": "DEF",
-          "team": "JAX",
+          "team": "WAS",
           "status": null
         }
       ],
@@ -2058,10 +2058,10 @@
           "status": "Active"
         },
         {
-          "player_id": "829",
-          "name": "Andy Dalton",
+          "player_id": "7523",
+          "name": "Trevor Lawrence",
           "position": "QB",
-          "team": "PHI",
+          "team": "JAX",
           "status": "Active"
         },
         {
@@ -2072,10 +2072,10 @@
           "status": "Active"
         },
         {
-          "player_id": "BUF",
-          "name": "Buffalo Bills",
+          "player_id": "JAX",
+          "name": "Jacksonville Jaguars",
           "position": "DEF",
-          "team": "BUF",
+          "team": "JAX",
           "status": null
         }
       ],
