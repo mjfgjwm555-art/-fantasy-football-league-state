@@ -1,18 +1,18 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-12-18T23:41:27.548730+00:00",
+  "generated_at_utc": "2026-12-19T02:41:06.353062+00:00",
   "source": "Sleeper API",
   "league_id": "1332851598593908736",
   "user_id": "731759054447321088",
   "freshness": {
-    "generated_at_utc": "2026-12-18T23:41:27.548730+00:00",
+    "generated_at_utc": "2026-12-19T02:41:06.353062+00:00",
     "refresh_target_minutes": 15
   },
   "nfl_state": {
     "week": 15,
-    "season_type": "regular",
-    "season": "2026",
     "leg": 15,
+    "season": "2026",
+    "season_type": "regular",
     "league_season": "2026",
     "previous_season": "2025",
     "season_start_date": "2026-09-09",
@@ -85,11 +85,11 @@
     "avatar": null,
     "company_id": null,
     "league_id": "1332851598593908736",
-    "last_message_id": "1439762937425195008",
+    "last_message_id": "1439843888331264000",
     "sport": "nfl",
-    "season_type": "regular",
-    "season": "2026",
     "shard": 697,
+    "season": "2026",
+    "season_type": "regular",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 3.0,
@@ -151,11 +151,16 @@
     "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1797628743085,
+    "last_message_time": 1797648043285,
     "last_pinned_message_id": null,
-    "last_read_id": null,
     "draft_id": "1332851598610690048",
+    "last_read_id": null,
     "previous_league_id": "1204162266396639232",
+    "bracket_id": 1438816455322800128,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": 1438816455326994432,
+    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "QB",
@@ -179,11 +184,6 @@
       "BN",
       "BN"
     ],
-    "group_id": null,
-    "bracket_id": 1438816455322800128,
-    "bracket_overrides_id": null,
-    "loser_bracket_id": 1438816455326994432,
-    "loser_bracket_overrides_id": null,
     "total_rosters": 10
   },
   "my_roster": {
@@ -1893,6 +1893,13 @@
           "status": "Active"
         },
         {
+          "player_id": "829",
+          "name": "Andy Dalton",
+          "position": "QB",
+          "team": "PHI",
+          "status": "Active"
+        },
+        {
           "player_id": "9228",
           "name": "Bryce Young",
           "position": "QB",
@@ -2002,13 +2009,6 @@
       ],
       "bench": [
         {
-          "player_id": "11559",
-          "name": "Michael Penix",
-          "position": "QB",
-          "team": "ATL",
-          "status": "Active"
-        },
-        {
           "player_id": "11624",
           "name": "Xavier Worthy",
           "position": "WR",
@@ -2058,6 +2058,13 @@
           "status": "Active"
         },
         {
+          "player_id": "829",
+          "name": "Andy Dalton",
+          "position": "QB",
+          "team": "PHI",
+          "status": "Active"
+        },
+        {
           "player_id": "9480",
           "name": "Brenton Strange",
           "position": "TE",
@@ -2096,6 +2103,13 @@
         }
       ],
       "reserve": [
+        {
+          "player_id": "11559",
+          "name": "Michael Penix",
+          "position": "QB",
+          "team": "ATL",
+          "status": "Active"
+        },
         {
           "player_id": "8126",
           "name": "Wan'Dale Robinson",
