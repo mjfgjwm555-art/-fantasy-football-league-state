@@ -1,11 +1,11 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-12-20T11:02:13.675353+00:00",
+  "generated_at_utc": "2026-12-20T16:07:11.307424+00:00",
   "source": "Sleeper API",
   "league_id": "1332851598593908736",
   "user_id": "731759054447321088",
   "freshness": {
-    "generated_at_utc": "2026-12-20T11:02:13.675353+00:00",
+    "generated_at_utc": "2026-12-20T16:07:11.307424+00:00",
     "refresh_target_minutes": 15
   },
   "nfl_state": {
@@ -83,8 +83,8 @@
       "daily_waivers_last_ran": 9
     },
     "avatar": null,
-    "league_id": "1332851598593908736",
     "company_id": null,
+    "league_id": "1332851598593908736",
     "shard": 697,
     "season": "2026",
     "season_type": "regular",
@@ -156,7 +156,11 @@
     "draft_id": "1332851598610690048",
     "last_read_id": null,
     "previous_league_id": "1204162266396639232",
+    "bracket_id": 1438816455322800128,
+    "bracket_overrides_id": null,
     "group_id": null,
+    "loser_bracket_id": 1438816455326994432,
+    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "QB",
@@ -180,10 +184,6 @@
       "BN",
       "BN"
     ],
-    "bracket_id": 1438816455322800128,
-    "bracket_overrides_id": null,
-    "loser_bracket_id": 1438816455326994432,
-    "loser_bracket_overrides_id": null,
     "total_rosters": 10
   },
   "my_roster": {
