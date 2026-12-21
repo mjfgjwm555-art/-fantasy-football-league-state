@@ -1,11 +1,11 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-12-20T23:30:56.194774+00:00",
+  "generated_at_utc": "2026-12-21T02:40:26.475454+00:00",
   "source": "Sleeper API",
   "league_id": "1332851598593908736",
   "user_id": "731759054447321088",
   "freshness": {
-    "generated_at_utc": "2026-12-20T23:30:56.194774+00:00",
+    "generated_at_utc": "2026-12-21T02:40:26.475454+00:00",
     "refresh_target_minutes": 15
   },
   "nfl_state": {
@@ -85,10 +85,10 @@
     "avatar": null,
     "company_id": null,
     "league_id": "1332851598593908736",
-    "shard": 697,
-    "season": "2026",
-    "season_type": "regular",
     "sport": "nfl",
+    "season_type": "regular",
+    "season": "2026",
+    "shard": 697,
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 3.0,
@@ -144,14 +144,14 @@
       "pts_allow_7_13": 6.0,
       "st_ff": 1.0
     },
-    "last_message_id": "1440520136581738496",
+    "last_message_id": "1440524467326451712",
     "last_author_avatar": "f0edbf4278f53f9425db175073df6584",
     "last_author_display_name": "cprouty7",
     "last_author_id": "989724007261933568",
     "last_author_is_bot": false,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1797809273432,
+    "last_message_time": 1797810305963,
     "last_pinned_message_id": null,
     "last_read_id": null,
     "draft_id": "1332851598610690048",
