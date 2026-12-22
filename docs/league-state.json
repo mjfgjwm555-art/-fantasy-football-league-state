@@ -1,11 +1,11 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-12-21T19:28:03.263340+00:00",
+  "generated_at_utc": "2026-12-22T01:44:49.988442+00:00",
   "source": "Sleeper API",
   "league_id": "1332851598593908736",
   "user_id": "731759054447321088",
   "freshness": {
-    "generated_at_utc": "2026-12-21T19:28:03.263340+00:00",
+    "generated_at_utc": "2026-12-22T01:44:49.988442+00:00",
     "refresh_target_minutes": 15
   },
   "nfl_state": {
@@ -83,11 +83,8 @@
       "daily_waivers_last_ran": 9
     },
     "avatar": null,
+    "company_id": null,
     "league_id": "1332851598593908736",
-    "shard": 697,
-    "season": "2026",
-    "season_type": "regular",
-    "sport": "nfl",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 3.0,
@@ -143,19 +140,27 @@
       "pts_allow_7_13": 6.0,
       "st_ff": 1.0
     },
-    "last_message_id": "1440524467326451712",
-    "company_id": null,
-    "last_author_avatar": "f0edbf4278f53f9425db175073df6584",
-    "last_author_display_name": "cprouty7",
-    "last_author_id": "989724007261933568",
+    "season": "2026",
+    "season_type": "regular",
+    "sport": "nfl",
+    "last_message_id": "1440873025384763392",
+    "shard": 697,
+    "last_author_avatar": "b319fdf8b7b5b0359d3c78622ba4d70c",
+    "last_author_display_name": "jschultz1414",
+    "last_author_id": "735494799083352064",
     "last_author_is_bot": false,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1797810305963,
+    "last_message_time": 1797893408680,
     "last_pinned_message_id": null,
-    "draft_id": "1332851598610690048",
     "last_read_id": null,
+    "draft_id": "1332851598610690048",
     "previous_league_id": "1204162266396639232",
+    "bracket_id": 1438816455322800128,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": 1438816455326994432,
+    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "QB",
@@ -179,11 +184,6 @@
       "BN",
       "BN"
     ],
-    "bracket_id": 1438816455322800128,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": 1438816455326994432,
-    "loser_bracket_overrides_id": null,
     "total_rosters": 10
   },
   "my_roster": {
