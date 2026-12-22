@@ -1,11 +1,11 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-12-22T15:43:19.658496+00:00",
+  "generated_at_utc": "2026-12-22T21:03:19.655321+00:00",
   "source": "Sleeper API",
   "league_id": "1332851598593908736",
   "user_id": "731759054447321088",
   "freshness": {
-    "generated_at_utc": "2026-12-22T15:43:19.658496+00:00",
+    "generated_at_utc": "2026-12-22T21:03:19.655321+00:00",
     "refresh_target_minutes": 15
   },
   "nfl_state": {
@@ -85,7 +85,6 @@
     "avatar": null,
     "company_id": null,
     "league_id": "1332851598593908736",
-    "last_message_id": "1440984004470804480",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 3.0,
@@ -143,19 +142,25 @@
     },
     "season": "2026",
     "season_type": "regular",
-    "sport": "nfl",
     "shard": 697,
-    "draft_id": "1332851598610690048",
+    "sport": "nfl",
+    "last_message_id": "1440984004470804480",
     "last_author_avatar": "9ea260763c2cd91df1f499f5274fddf3",
     "last_author_display_name": "sunnyd2293",
     "last_author_id": "605127519477260288",
     "last_author_is_bot": false,
     "last_message_attachment": null,
+    "draft_id": "1332851598610690048",
     "last_message_text_map": null,
     "last_message_time": 1797919868160,
     "last_pinned_message_id": null,
     "last_read_id": null,
     "previous_league_id": "1204162266396639232",
+    "bracket_id": 1438816455322800128,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": 1438816455326994432,
+    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "QB",
@@ -179,11 +184,6 @@
       "BN",
       "BN"
     ],
-    "bracket_id": 1438816455322800128,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": 1438816455326994432,
-    "loser_bracket_overrides_id": null,
     "total_rosters": 10
   },
   "my_roster": {
@@ -3883,17 +3883,17 @@
           "status": "Active"
         },
         {
-          "player_id": "9753",
-          "name": "Zach Charbonnet",
+          "player_id": "5967",
+          "name": "Tony Pollard",
           "position": "RB",
-          "team": "SEA",
+          "team": "TEN",
           "status": "Active"
         },
         {
-          "player_id": "8112",
-          "name": "Drake London",
+          "player_id": "12492",
+          "name": "Pat Bryant",
           "position": "WR",
-          "team": "ATL",
+          "team": "DEN",
           "status": "Active"
         },
         {
@@ -3911,17 +3911,17 @@
           "status": "Active"
         },
         {
+          "player_id": "8148",
+          "name": "Jameson Williams",
+          "position": "WR",
+          "team": "DET",
+          "status": "Active"
+        },
+        {
           "player_id": "6801",
           "name": "Tee Higgins",
           "position": "WR",
           "team": "CIN",
-          "status": "Active"
-        },
-        {
-          "player_id": "5967",
-          "name": "Tony Pollard",
-          "position": "RB",
-          "team": "TEN",
           "status": "Active"
         },
         {
@@ -3940,13 +3940,6 @@
         }
       ],
       "bench": [
-        {
-          "player_id": "12492",
-          "name": "Pat Bryant",
-          "position": "WR",
-          "team": "DEN",
-          "status": "Active"
-        },
         {
           "player_id": "13294",
           "name": "Makai Lemon",
@@ -3983,6 +3976,13 @@
           "status": "Active"
         },
         {
+          "player_id": "8112",
+          "name": "Drake London",
+          "position": "WR",
+          "team": "ATL",
+          "status": "Active"
+        },
+        {
           "player_id": "8132",
           "name": "Tyler Allgeier",
           "position": "RB",
@@ -3997,17 +3997,17 @@
           "status": "Active"
         },
         {
-          "player_id": "8148",
-          "name": "Jameson Williams",
-          "position": "WR",
-          "team": "DET",
-          "status": "Active"
-        },
-        {
           "player_id": "9484",
           "name": "Tucker Kraft",
           "position": "TE",
           "team": "GB",
+          "status": "Active"
+        },
+        {
+          "player_id": "9753",
+          "name": "Zach Charbonnet",
+          "position": "RB",
+          "team": "SEA",
           "status": "Active"
         }
       ],
