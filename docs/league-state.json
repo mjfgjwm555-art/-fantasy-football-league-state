@@ -1,11 +1,11 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-12-23T15:12:54.846230+00:00",
+  "generated_at_utc": "2026-12-23T20:42:58.967765+00:00",
   "source": "Sleeper API",
   "league_id": "1332851598593908736",
   "user_id": "731759054447321088",
   "freshness": {
-    "generated_at_utc": "2026-12-23T15:12:54.846230+00:00",
+    "generated_at_utc": "2026-12-23T20:42:58.967765+00:00",
     "refresh_target_minutes": 15
   },
   "nfl_state": {
@@ -85,6 +85,10 @@
     "avatar": null,
     "company_id": null,
     "league_id": "1332851598593908736",
+    "sport": "nfl",
+    "season_type": "regular",
+    "season": "2026",
+    "shard": 697,
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 3.0,
@@ -140,10 +144,6 @@
       "pts_allow_7_13": 6.0,
       "st_ff": 1.0
     },
-    "season": "2026",
-    "season_type": "regular",
-    "shard": 697,
-    "sport": "nfl",
     "last_message_id": "1441453494509776896",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
@@ -156,11 +156,6 @@
     "last_read_id": null,
     "draft_id": "1332851598610690048",
     "previous_league_id": "1204162266396639232",
-    "bracket_id": 1438816455322800128,
-    "bracket_overrides_id": null,
-    "group_id": null,
-    "loser_bracket_id": 1438816455326994432,
-    "loser_bracket_overrides_id": null,
     "roster_positions": [
       "QB",
       "QB",
@@ -184,6 +179,11 @@
       "BN",
       "BN"
     ],
+    "bracket_id": 1438816455322800128,
+    "bracket_overrides_id": null,
+    "group_id": null,
+    "loser_bracket_id": 1438816455326994432,
+    "loser_bracket_overrides_id": null,
     "total_rosters": 10
   },
   "my_roster": {
@@ -3904,6 +3904,13 @@
           "status": "Active"
         },
         {
+          "player_id": "12502",
+          "name": "Gunnar Helm",
+          "position": "TE",
+          "team": "TEN",
+          "status": "Active"
+        },
+        {
           "player_id": "8148",
           "name": "Jameson Williams",
           "position": "WR",
@@ -3916,16 +3923,23 @@
           "position": "WR",
           "team": "CIN",
           "status": "Active"
+        },
+        {
+          "player_id": "6083",
+          "name": "Matt Gay",
+          "position": "K",
+          "team": "LV",
+          "status": "Active"
+        },
+        {
+          "player_id": "NO",
+          "name": "New Orleans Saints",
+          "position": "DEF",
+          "team": "NO",
+          "status": null
         }
       ],
       "bench": [
-        {
-          "player_id": "12502",
-          "name": "Gunnar Helm",
-          "position": "TE",
-          "team": "TEN",
-          "status": "Active"
-        },
         {
           "player_id": "13294",
           "name": "Makai Lemon",
@@ -3962,13 +3976,6 @@
           "status": "Active"
         },
         {
-          "player_id": "6083",
-          "name": "Matt Gay",
-          "position": "K",
-          "team": "LV",
-          "status": "Active"
-        },
-        {
           "player_id": "8112",
           "name": "Drake London",
           "position": "WR",
@@ -4002,13 +4009,6 @@
           "position": "RB",
           "team": "SEA",
           "status": "Active"
-        },
-        {
-          "player_id": "NO",
-          "name": "New Orleans Saints",
-          "position": "DEF",
-          "team": "NO",
-          "status": null
         }
       ],
       "taxi": [
