@@ -1,18 +1,18 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-12-26T20:41:36.497694+00:00",
+  "generated_at_utc": "2026-12-27T00:05:30.084137+00:00",
   "source": "Sleeper API",
   "league_id": "1332851598593908736",
   "user_id": "731759054447321088",
   "freshness": {
-    "generated_at_utc": "2026-12-26T20:41:36.497694+00:00",
+    "generated_at_utc": "2026-12-27T00:05:30.084137+00:00",
     "refresh_target_minutes": 15
   },
   "nfl_state": {
     "week": 16,
-    "leg": 16,
-    "season": "2026",
     "season_type": "regular",
+    "season": "2026",
+    "leg": 16,
     "league_season": "2026",
     "previous_season": "2025",
     "season_start_date": "2026-09-09",
@@ -85,10 +85,6 @@
     "avatar": null,
     "company_id": null,
     "league_id": "1332851598593908736",
-    "shard": 697,
-    "season": "2026",
-    "season_type": "regular",
-    "sport": "nfl",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 3.0,
@@ -144,8 +140,11 @@
       "pts_allow_7_13": 6.0,
       "st_ff": 1.0
     },
+    "season": "2026",
+    "season_type": "regular",
+    "shard": 697,
+    "sport": "nfl",
     "last_message_id": "1442089615329619968",
-    "draft_id": "1332851598610690048",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
@@ -154,6 +153,7 @@
     "last_message_text_map": null,
     "last_message_time": 1798183466325,
     "last_pinned_message_id": null,
+    "draft_id": "1332851598610690048",
     "last_read_id": null,
     "previous_league_id": "1204162266396639232",
     "roster_positions": [
@@ -179,9 +179,9 @@
       "BN",
       "BN"
     ],
+    "group_id": null,
     "bracket_id": 1438816455322800128,
     "bracket_overrides_id": null,
-    "group_id": null,
     "loser_bracket_id": 1438816455326994432,
     "loser_bracket_overrides_id": null,
     "total_rosters": 10
