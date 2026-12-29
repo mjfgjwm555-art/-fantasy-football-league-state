@@ -1,11 +1,11 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2026-12-29T11:02:49.917327+00:00",
+  "generated_at_utc": "2026-12-29T18:48:40.263619+00:00",
   "source": "Sleeper API",
   "league_id": "1332851598593908736",
   "user_id": "731759054447321088",
   "freshness": {
-    "generated_at_utc": "2026-12-29T11:02:49.917327+00:00",
+    "generated_at_utc": "2026-12-29T18:48:40.263619+00:00",
     "refresh_target_minutes": 15
   },
   "nfl_state": {
@@ -144,14 +144,14 @@
       "pts_allow_7_13": 6.0,
       "st_ff": 1.0
     },
-    "last_message_id": "1443482687703638016",
-    "last_author_avatar": "613b34adae9fb7799cea62ed1645ba96",
-    "last_author_display_name": "Doctorie",
-    "last_author_id": "731759054447321088",
+    "last_message_id": "1443690039694344192",
+    "last_author_avatar": "15d7cf259bc30eab8f6120f45f652fb6",
+    "last_author_display_name": "BuiltFoardTough",
+    "last_author_id": "727024339593056256",
     "last_author_is_bot": false,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1798515600662,
+    "last_message_time": 1798565037232,
     "last_pinned_message_id": null,
     "last_read_id": null,
     "draft_id": "1332851598610690048",
@@ -179,9 +179,9 @@
       "BN",
       "BN"
     ],
+    "group_id": null,
     "bracket_id": 1438816455322800128,
     "bracket_overrides_id": null,
-    "group_id": null,
     "loser_bracket_id": 1438816455326994432,
     "loser_bracket_overrides_id": null,
     "total_rosters": 10
