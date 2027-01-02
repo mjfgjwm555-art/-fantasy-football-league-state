@@ -1,11 +1,11 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2027-01-02T00:11:54.302498+00:00",
+  "generated_at_utc": "2027-01-02T06:15:19.053356+00:00",
   "source": "Sleeper API",
   "league_id": "1332851598593908736",
   "user_id": "731759054447321088",
   "freshness": {
-    "generated_at_utc": "2027-01-02T00:11:54.302498+00:00",
+    "generated_at_utc": "2027-01-02T06:15:19.053356+00:00",
     "refresh_target_minutes": 15
   },
   "nfl_state": {
@@ -83,11 +83,8 @@
       "daily_waivers_last_ran": 9
     },
     "avatar": null,
-    "league_id": "1332851598593908736",
     "company_id": null,
-    "sport": "nfl",
-    "season_type": "regular",
-    "season": "2026",
+    "league_id": "1332851598593908736",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 3.0,
@@ -143,16 +140,19 @@
       "pts_allow_7_13": 6.0,
       "st_ff": 1.0
     },
+    "season": "2026",
+    "season_type": "regular",
+    "sport": "nfl",
+    "last_message_id": "1444904869050712064",
     "shard": 697,
-    "last_message_id": "1444824872499834880",
     "draft_id": "1332851598610690048",
-    "last_author_avatar": "15d7cf259bc30eab8f6120f45f652fb6",
-    "last_author_display_name": "BuiltFoardTough",
-    "last_author_id": "727024339593056256",
-    "last_author_is_bot": false,
+    "last_author_avatar": null,
+    "last_author_display_name": "sys",
+    "last_author_id": "166666666666666666",
+    "last_author_is_bot": true,
     "last_message_attachment": null,
     "last_message_text_map": null,
-    "last_message_time": 1798835602454,
+    "last_message_time": 1798854675117,
     "last_pinned_message_id": null,
     "last_read_id": null,
     "previous_league_id": "1204162266396639232",
@@ -2155,6 +2155,13 @@
           "status": "Active"
         },
         {
+          "player_id": "11655",
+          "name": "Tyrone Tracy",
+          "position": "RB",
+          "team": "NYG",
+          "status": "Active"
+        },
+        {
           "player_id": "11786",
           "name": "Cam Little",
           "position": "K",
@@ -2387,6 +2394,13 @@
           "name": "Jonathon Brooks",
           "position": "RB",
           "team": "CAR",
+          "status": "Active"
+        },
+        {
+          "player_id": "11655",
+          "name": "Tyrone Tracy",
+          "position": "RB",
+          "team": "NYG",
           "status": "Active"
         },
         {
