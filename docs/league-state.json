@@ -1,11 +1,11 @@
 {
   "schema_version": "2.0",
-  "generated_at_utc": "2027-01-02T13:57:14.811610+00:00",
+  "generated_at_utc": "2027-01-02T19:14:27.888517+00:00",
   "source": "Sleeper API",
   "league_id": "1332851598593908736",
   "user_id": "731759054447321088",
   "freshness": {
-    "generated_at_utc": "2027-01-02T13:57:14.811610+00:00",
+    "generated_at_utc": "2027-01-02T19:14:27.888517+00:00",
     "refresh_target_minutes": 15
   },
   "nfl_state": {
@@ -85,6 +85,10 @@
     "avatar": null,
     "company_id": null,
     "league_id": "1332851598593908736",
+    "shard": 697,
+    "season": "2026",
+    "season_type": "regular",
+    "sport": "nfl",
     "scoring_settings": {
       "sack": 1.0,
       "fgm_40_49": 3.0,
@@ -140,12 +144,7 @@
       "pts_allow_7_13": 6.0,
       "st_ff": 1.0
     },
-    "season": "2026",
-    "season_type": "regular",
-    "sport": "nfl",
     "last_message_id": "1444904869050712064",
-    "shard": 697,
-    "draft_id": "1332851598610690048",
     "last_author_avatar": null,
     "last_author_display_name": "sys",
     "last_author_id": "166666666666666666",
@@ -154,6 +153,7 @@
     "last_message_text_map": null,
     "last_message_time": 1798854675117,
     "last_pinned_message_id": null,
+    "draft_id": "1332851598610690048",
     "last_read_id": null,
     "previous_league_id": "1204162266396639232",
     "bracket_id": 1438816455322800128,
@@ -3940,6 +3940,13 @@
           "status": "Active"
         },
         {
+          "player_id": "6083",
+          "name": "Matt Gay",
+          "position": "K",
+          "team": "LV",
+          "status": "Active"
+        },
+        {
           "player_id": "BUF",
           "name": "Buffalo Bills",
           "position": "DEF",
@@ -3988,13 +3995,6 @@
           "name": "Jakobi Meyers",
           "position": "WR",
           "team": "JAX",
-          "status": "Active"
-        },
-        {
-          "player_id": "6083",
-          "name": "Matt Gay",
-          "position": "K",
-          "team": "LV",
           "status": "Active"
         },
         {
